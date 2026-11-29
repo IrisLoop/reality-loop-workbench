@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-11-27",
-  "generatedAt": "2026-11-28T03:51:08.472Z",
-  "targetDate": "2026-11-27",
+  "updated": "2026-11-28",
+  "generatedAt": "2026-11-29T02:59:51.218Z",
+  "targetDate": "2026-11-28",
   "timezone": "Asia/Shanghai",
-  "itemCount": 5,
+  "itemCount": 1,
   "source": {
     "name": "AI HOT",
     "url": "https://aihot.virxact.com/agent",
@@ -14,94 +14,22 @@
   "disclaimer": "标题与摘要来自 AI HOT 聚合与 AI 处理。重要事实请以原始来源为准。",
   "items": [
     {
-      "id": "v5fxjqr2vapkk9vn1j9a8ke96",
-      "title": "Dragos 调查称 MiniMax 在用户请求不存储的情况下仍打开提示词中的私有链接",
-      "originalTitle": "According to US security firm Dragos, MiniMax collected private links from user prompts and opened them, even under no-storage requests.",
-      "summary": "据美国安全公司 Dragos，MiniMax 收集并打开了用户提示词中的私有链接，即便用户要求不存储数据。",
-      "source": "AI HOT · AI 摘要 · X：Rohan Paul (@rohanpaul_ai)",
-      "url": "https://aihot.news/items/v5fxjqr2vapkk9vn1j9a8ke96",
-      "originalUrl": "https://x.com/rohanpaul_ai/status/2126214860421914884",
-      "aihotUrl": "https://aihot.news/items/v5fxjqr2vapkk9vn1j9a8ke96",
-      "tags": [
-        "行业"
-      ],
-      "category": "industry",
-      "score": 84,
-      "date": "2026-11-27",
-      "publishedAt": "2026-11-27T07:21:40.000Z",
-      "discoveredAt": "2026-11-27T07:30:35.954Z"
-    },
-    {
-      "id": "cdkswjz368inpelrz3f52rekx",
-      "title": "实测支付宝 SkillPay：手把手教你怎么把 Skill 挂上去卖钱",
+      "id": "j903zx9d0v80rsxi3aw7yj12s",
+      "title": "MiniMax 评估内部模型逆向能力：200 万行 Rust 克隆知名二进制分析软件",
       "originalTitle": null,
-      "summary": "作者完整实测支付宝 SkillPay 平台的 Skill 变现流程，该平台7月上线，支持买断和订阅两种售卖模式。买断制将 Skill 完整内容交付本地，订阅制把 Skill 保留在云端沙盒中、Agent 看不到明文；买断定价 0.01-50 元，订阅按周月季度收费上限 50 元，免费试用最低 5 次。",
-      "source": "AI HOT · AI 摘要 · 公众号：数字生命卡兹克",
-      "url": "https://aihot.news/items/cdkswjz368inpelrz3f52rekx",
-      "originalUrl": "https://mp.weixin.qq.com/s/x7Yt237NPL-sLvkUJlwESw",
-      "aihotUrl": "https://aihot.news/items/cdkswjz368inpelrz3f52rekx",
+      "summary": "MiniMax 发布对内部最智能模型逆向工程能力的内部评估报告，称模型可自主编排多智能体对闭源软件做端到端功能复刻，并绕过代码混淆与虚拟化保护。",
+      "source": "AI HOT · AI 摘要 · 公众号：MiniMax（稀宇科技）",
+      "url": "https://aihot.news/items/j903zx9d0v80rsxi3aw7yj12s",
+      "originalUrl": "https://mp.weixin.qq.com/s/qUleB85D-VEQx4RO_Wfjsw",
+      "aihotUrl": "https://aihot.news/items/j903zx9d0v80rsxi3aw7yj12s",
       "tags": [
-        "技巧"
+        "论文"
       ],
-      "category": "tip",
-      "score": 71,
-      "date": "2026-11-27",
-      "publishedAt": "2026-11-26T23:56:00.000Z",
-      "discoveredAt": "2026-11-27T00:02:10.632Z"
-    },
-    {
-      "id": "tiqf353lek6sib8ktn8uvc6nc",
-      "title": "Antigravity 实用技巧：在 GEMINI.md 加一句话让模型边干活边汇报",
-      "originalTitle": "分享个Antigravity的小技巧。",
-      "summary": "卡兹克分享一个 Antigravity 使用技巧，针对模型长时间闷头干活不输出信息的问题，只需在 GEMINI.md 中加一句话，要求动手前说要做什么、有发现、换方向、卡住或连干四五步时再说一句，即可获得类似 Claude 或 Codex 那种实时汇报进度的交互体验。",
-      "source": "AI HOT · AI 摘要 · X：卡兹克 (@Khazix0918)",
-      "url": "https://aihot.news/items/tiqf353lek6sib8ktn8uvc6nc",
-      "originalUrl": "https://x.com/Khazix0918/status/2126294658431201385",
-      "aihotUrl": "https://aihot.news/items/tiqf353lek6sib8ktn8uvc6nc",
-      "tags": [
-        "技巧"
-      ],
-      "category": "tip",
-      "score": 69,
-      "date": "2026-11-27",
-      "publishedAt": "2026-11-27T12:38:45.000Z",
-      "discoveredAt": "2026-11-27T12:45:40.577Z"
-    },
-    {
-      "id": "gc4qp85ij5qzhu53qzkg8quqj",
-      "title": "Karpathy 用 Claude Code 和 Opus 5.5 把美国真实数据做成文明风格游戏地图",
-      "originalTitle": "Wow!",
-      "summary": "Karpathy 分享用 Claude Code 桌面版加 Opus 5.5（开启 ultracode）构建的美国文明风格游戏地图，7 小时生成 45K 行代码，整合 Census、BEA、BLS、EIA、NOAA 等 31 个真实数据源，统一到 25 km 六边形网格。GDP 映射为金产量、城市按真实产业分化，含 19 个视图、524 个都市的 City View 和覆盖 3,100+ 县的 Explorer，已部署在 https://karpathy.ai/usaciv/。作者 Ado 转发并感叹。",
-      "source": "AI HOT · AI 摘要 · X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)",
-      "url": "https://aihot.news/items/gc4qp85ij5qzhu53qzkg8quqj",
-      "originalUrl": "https://x.com/adocomplete/status/2125994186252161315",
-      "aihotUrl": "https://aihot.news/items/gc4qp85ij5qzhu53qzkg8quqj",
-      "tags": [
-        "技巧"
-      ],
-      "category": "tip",
-      "score": 67,
-      "date": "2026-11-27",
-      "publishedAt": "2026-11-26T16:44:47.000Z",
-      "discoveredAt": "2026-11-26T16:53:27.075Z"
-    },
-    {
-      "id": "l9md8ugx8e2zlm5g1tuqthmaw",
-      "title": "OpenBMB 点评 InternLM 基于 MiniCPM-o 4.5 打造的 Sage-Interaction",
-      "originalTitle": "Exciting to see Sage-Interaction built on MiniCPM-o 4.5! 💙 Listening while speaking and delegating complex tasks without interrupting th...",
-      "summary": "OpenBMB 转发并点评上海人工智能实验室 InternLM 团队发布的开源全双工语音视频模型 Sage-Interaction，该模型基于 MiniCPM-o 4.5 构建。OpenBMB 称赞其边说边听、在不打断对话的情况下把复杂任务交给后端模型，是迈向更自然 AI 交互的一步，并向 InternLM 团队致意。",
-      "source": "AI HOT · AI 摘要 · X：面壁智能 OpenBMB (@OpenBMB)",
-      "url": "https://aihot.news/items/l9md8ugx8e2zlm5g1tuqthmaw",
-      "originalUrl": "https://x.com/OpenBMB/status/2126308118741323853",
-      "aihotUrl": "https://aihot.news/items/l9md8ugx8e2zlm5g1tuqthmaw",
-      "tags": [
-        "行业"
-      ],
-      "category": "industry",
-      "score": 65,
-      "date": "2026-11-27",
-      "publishedAt": "2026-11-27T13:32:15.000Z",
-      "discoveredAt": "2026-11-27T13:51:45.203Z"
+      "category": "paper",
+      "score": 75,
+      "date": "2026-11-28",
+      "publishedAt": "2026-11-28T12:52:31.000Z",
+      "discoveredAt": "2026-11-28T13:01:58.696Z"
     }
   ]
 }
