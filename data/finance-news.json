@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "status": "partial",
-  "updated": "2026-12-03",
-  "generatedAt": "2026-12-03T21:29:32.469Z",
-  "targetDate": "2026-12-03",
+  "updated": "2026-12-04",
+  "generatedAt": "2026-12-05T03:36:20.521Z",
+  "targetDate": "2026-12-04",
   "timezone": "Asia/Shanghai",
-  "itemCount": 1,
+  "itemCount": 2,
   "targetItemCount": 10,
   "sourceHealth": [
     {
       "name": "中国证监会",
       "status": "ok",
-      "itemCount": 0,
-      "message": "目标日期没有符合金融筛选条件的条目"
+      "itemCount": 2,
+      "message": ""
     },
     {
       "name": "中国人民银行",
@@ -43,26 +43,48 @@
   "disclaimer": "以上内容仅用于金融知识学习，不构成投资建议。重要事实请以原始来源、监管机构或交易所披露为准。",
   "items": [
     {
-      "id": "1650f7e0e100f66d720a",
+      "id": "fcdd69016e84daa0b8a2",
       "category": "policy_regulation",
       "categoryLabel": "政策与监管",
-      "title": "中国人民银行行长潘功胜在中国人民银行-国际货币基金组织关于“人工智能、货币政策和金融稳定”高级别会议上的致辞",
+      "title": "中国人民银行和国际货币基金组织联合举办“人工智能、货币政策和金融稳定”高级别会议",
       "summary": null,
       "source": "中国人民银行",
       "sources": [
         {
           "name": "中国人民银行",
-          "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026120308474624672/index.html",
+          "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026120418133030631/index.html",
           "urlType": "article"
         }
       ],
-      "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026120308474624672/index.html",
+      "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026120418133030631/index.html",
       "urlType": "article",
-      "publishedAt": "2026-12-03T00:47:46.000Z",
-      "date": "2026-12-03",
+      "publishedAt": "2026-12-04T10:13:30.000Z",
+      "date": "2026-12-04",
       "verification": "official",
       "whySelected": "来自官方机构、监管部门或交易所公开信息",
       "score": 62
+    },
+    {
+      "id": "9a1fa3c857a38324c0ec",
+      "category": "policy_regulation",
+      "categoryLabel": "政策与监管",
+      "title": "中国证监会就《证券市场内幕交易案件行政处罚实施规则（征求意见稿）》公开征求意见",
+      "summary": "为深入贯彻落实《国务院关于加强监管防范风险推动资本市场高质量发展的若干意见》精神，统一执法尺度，更",
+      "source": "中国证监会",
+      "sources": [
+        {
+          "name": "中国证监会",
+          "url": "https://www.csrc.gov.cn/csrc/c100028/c7675034/content.shtml",
+          "urlType": "article"
+        }
+      ],
+      "url": "https://www.csrc.gov.cn/csrc/c100028/c7675085/content.shtml",
+      "urlType": "article",
+      "publishedAt": "2026-12-04T07:25:05.000Z",
+      "date": "2026-12-04",
+      "verification": "official",
+      "whySelected": "来自官方机构、监管部门或交易所公开信息",
+      "score": 57
     }
   ]
 }

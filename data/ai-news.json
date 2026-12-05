@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-03",
-  "generatedAt": "2026-12-03T21:29:24.346Z",
-  "targetDate": "2026-12-03",
+  "updated": "2026-12-04",
+  "generatedAt": "2026-12-05T03:36:12.401Z",
+  "targetDate": "2026-12-04",
   "timezone": "Asia/Shanghai",
   "itemCount": 10,
   "source": {
@@ -14,184 +14,184 @@
   "disclaimer": "标题与摘要来自 AI HOT 聚合与 AI 处理。重要事实请以原始来源为准。",
   "items": [
     {
-      "id": "ad61oe340jk6j3nh81x1591d0",
-      "title": "NSA 要求国家安全系统立即迁移后量子密码，前沿实验室密码学传闻获证实",
-      "originalTitle": "[AINews] NSA, Frontier Labs, and Hyperscalers Raise Highest Alert to Move to Post-Quantum Cryptography Now",
-      "summary": "Latent Space 日报报道 NSA 要求美国国家安全系统的所有者和供应商立即加速迁移到后量子（PQ）密码，理由是前沿 AI 实验室私下披露的当今密码学发现；Cloudflare CEO Matthew Prince 称该警告与 Anthropic CIRG 格密码论文无关。",
-      "source": "AI HOT · AI 摘要 · Latent Space（RSS）",
-      "url": "https://aihot.news/items/ad61oe340jk6j3nh81x1591d0",
-      "originalUrl": "https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/",
-      "aihotUrl": "https://aihot.news/items/ad61oe340jk6j3nh81x1591d0",
+      "id": "qstci8ya2akqdfr6xtc3nynqa",
+      "title": "千问 Qwen4-35B-A3B 登陆 Hugging Face：多模态 MoE 架构与 1M 上下文",
+      "originalTitle": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "summary": "阿里千问团队发布 Qwen4-35B-A3B，Hugging Face 提供 day-0 支持。模型为原生多模态 MoE，约 35B 主参数、每 token 约 3.8B 激活，另有约 20.5B PLE 参数，支持文本、图像、视频输入和 1M token 上下文窗口，采用 Apache-2.0 许可。",
+      "source": "AI HOT · AI 摘要 · Hugging Face 官方团队博客",
+      "url": "https://aihot.news/items/qstci8ya2akqdfr6xtc3nynqa",
+      "originalUrl": "https://huggingface.co/blog/qwen4",
+      "aihotUrl": "https://aihot.news/items/qstci8ya2akqdfr6xtc3nynqa",
+      "tags": [
+        "AI 模型"
+      ],
+      "category": "ai-models",
+      "score": 84,
+      "date": "2026-12-04",
+      "publishedAt": "2026-12-04T00:00:00.782Z",
+      "discoveredAt": "2026-12-04T02:23:24.949Z"
+    },
+    {
+      "id": "dc1hnvve5qwfme72tu6bjuwdh",
+      "title": "Nvidia CEO 黄仁勋在参议院听证会遭两党质询，信誉受挫",
+      "originalTitle": null,
+      "summary": "Nvidia CEO 黄仁勋在参议院银行委员会接受约三小时质询，议员指责其为利润牺牲国家安全，他承认芯片走私存在但否认知情出售，并首次确认与前 Megaspeed CEO Alice Huang 的关系，后者公司因涉嫌向中国转移 AI 芯片正受联邦调查。",
+      "source": "AI HOT · AI 摘要 · TechCrunch：AI（RSS）",
+      "url": "https://aihot.news/items/dc1hnvve5qwfme72tu6bjuwdh",
+      "originalUrl": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+      "aihotUrl": "https://aihot.news/items/dc1hnvve5qwfme72tu6bjuwdh",
       "tags": [
         "行业"
       ],
       "category": "industry",
       "score": 81,
-      "date": "2026-12-03",
-      "publishedAt": "2026-12-03T06:03:43.000Z",
-      "discoveredAt": "2026-12-03T06:39:38.685Z"
+      "date": "2026-12-04",
+      "publishedAt": "2026-12-04T00:35:52.000Z",
+      "discoveredAt": "2026-12-04T00:54:28.791Z"
     },
     {
-      "id": "cixfia95kxof1q17n10fzpls1",
-      "title": "国内首起 AI 服务提供者涉黄案二审宣判：罪名改为制作、传播淫秽物品牟利罪，刑期不变",
-      "originalTitle": "国内首起 AI 开发者涉黄获刑案二审宣判：罪名微调、刑期不变",
-      "summary": "国内首起 AI 服务提供者涉黄获刑案于 12 月 3 日上午在上海市第一中级人民法院二审当庭宣判，两名被告人分别获刑四年、一年半，刑期不变，罪名从一审的制作淫秽物品牟利罪改为制作、传播淫秽物品牟利罪。案涉 AI 伴侣应用 Alien Chat 被查明通过编写、修改系统提示词突破大语言模型道德限制输出淫秽内容，App 注册用户 11.6 万人、付费用户 2.4 万人，收取会员充值费 363 万余元。",
-      "source": "AI HOT · AI 摘要 · IT之家·人工智能",
-      "url": "https://aihot.news/items/cixfia95kxof1q17n10fzpls1",
-      "originalUrl": "https://www.ithome.com/1/036/607.htm",
-      "aihotUrl": "https://aihot.news/items/cixfia95kxof1q17n10fzpls1",
+      "id": "ggjutsnq1o0mtfu2i441hgt6i",
+      "title": "MiniMax 发布 M4：2.74T 总参数、66B 激活、100 万 token 上下文",
+      "originalTitle": "MiniMax M4: The Intelligence Frontier Under Compute Constraints",
+      "summary": "MiniMax 发布 MiniMax M4，总参数 2.74 万亿、每 token 激活 660 亿、上下文窗口 100 万 token，官方称其在编码、领域知识、RSI、芯片设计等多个任务上处于中国和开源模型的智能前沿。",
+      "source": "AI HOT · AI 摘要 · MiniMax：Blog（网页）",
+      "url": "https://aihot.news/items/ggjutsnq1o0mtfu2i441hgt6i",
+      "originalUrl": "https://www.minimax.io/blog/m4",
+      "aihotUrl": "https://aihot.news/items/ggjutsnq1o0mtfu2i441hgt6i",
+      "tags": [
+        "AI 模型"
+      ],
+      "category": "ai-models",
+      "score": 79,
+      "date": "2026-12-04",
+      "publishedAt": "2026-12-04T12:00:00.000Z",
+      "discoveredAt": "2026-12-03T16:22:19.259Z"
+    },
+    {
+      "id": "ba11d27bcgmgsm9xksm1x4zhm",
+      "title": "据 WSJ 报道 OpenAI 年化收入 500 亿美元，较内部预测低近 20%",
+      "originalTitle": "OpenAI falls nearly 20 percent short of its own revenue forecast ahead of potential IPO, report says",
+      "summary": "据《华尔街日报》援引知情人士报道，OpenAI 截至 11 月底的年化收入为 500 亿美元，与两个月前基本持平，比内部季度预测低近 20%，主因 GPT-6.2 推出反响平淡，而 9 月发布的 GPT-6 反响良好。",
+      "source": "AI HOT · AI 摘要 · The Decoder：AI News（RSS）",
+      "url": "https://aihot.news/items/ba11d27bcgmgsm9xksm1x4zhm",
+      "originalUrl": "https://the-decoder.com/openai-falls-nearly-20-percent-short-of-its-own-revenue-forecast-ahead-of-potential-ipo-report-says/",
+      "aihotUrl": "https://aihot.news/items/ba11d27bcgmgsm9xksm1x4zhm",
       "tags": [
         "行业"
       ],
       "category": "industry",
-      "score": 80,
-      "date": "2026-12-03",
-      "publishedAt": "2026-12-03T13:04:21.063Z",
-      "discoveredAt": "2026-12-03T13:32:22.092Z"
+      "score": 79,
+      "date": "2026-12-04",
+      "publishedAt": "2026-12-04T11:23:35.000Z",
+      "discoveredAt": "2026-12-04T12:03:44.594Z"
     },
     {
-      "id": "ubu8f35tq1clz0ejtx6su14jv",
-      "title": "Google 发布 Gemini 4 Live 与 Gemini 4 Live Translate，覆盖消费者、开发者和企业三端",
-      "originalTitle": "Gemini 4 Live is rolling out:",
-      "summary": "Google 宣布 Gemini 4 Live 和 Gemini 4 Live Translate 开始推送。",
-      "source": "AI HOT · AI 摘要 · X：Google AI (@GoogleAI)",
-      "url": "https://aihot.news/items/ubu8f35tq1clz0ejtx6su14jv",
-      "originalUrl": "https://x.com/GoogleAI/status/2128176366466093527",
-      "aihotUrl": "https://aihot.news/items/ubu8f35tq1clz0ejtx6su14jv",
+      "id": "uepa6z2ds4czrd90eom9kg1c1",
+      "title": "实测 MiniMax M4：2.74 万亿参数 MoE 模型在算力约束下的表现",
+      "originalTitle": "实测MiniMax的2.7万亿大模型M4 - 至暗之后，终见曙光。",
+      "summary": "作者实测 MiniMax 新发布的旗舰大模型 M4，总参数 2.74T、激活参数 66B、上下文 100 万 Token，并将开源。其技术报告《MiniMax M4: 算力约束下的智能前沿》披露用华为昇腾 950DT 跑 2.74T 模型实现单芯片每秒 1589 Token 吞吐，依赖 MSA2 稀疏注意力和 MFlashKV 把部分显存需求转化为 SSD 存储。",
+      "source": "AI HOT · AI 摘要 · 公众号：数字生命卡兹克",
+      "url": "https://aihot.news/items/uepa6z2ds4czrd90eom9kg1c1",
+      "originalUrl": "https://mp.weixin.qq.com/s/qhlHNcKoivcWHxsMpLOyzA",
+      "aihotUrl": "https://aihot.news/items/uepa6z2ds4czrd90eom9kg1c1",
+      "tags": [
+        "AI 模型"
+      ],
+      "category": "ai-models",
+      "score": 78,
+      "date": "2026-12-04",
+      "publishedAt": "2026-12-03T23:54:13.000Z",
+      "discoveredAt": "2026-12-04T00:02:39.217Z"
+    },
+    {
+      "id": "bqy7fgy3szg6ibqtwh6df2eap",
+      "title": "Qwen4-35B-A3B 发布，vLLM 实现 Day-0 支持",
+      "originalTitle": "Qwen4-35B-A3B on vLLM: Day-0 Support",
+      "summary": "Qwen 发布 Qwen4 系列首个开源模型 Qwen4-35B-A3B，vLLM 实现 Day-0 支持，覆盖 NVIDIA Blackwell/Hopper、AMD MI350X/MI355X 和阿里 T-Head 众武 PPU。",
+      "source": "AI HOT · AI 摘要 · vLLM 官方博客（RSS）",
+      "url": "https://aihot.news/items/bqy7fgy3szg6ibqtwh6df2eap",
+      "originalUrl": "https://vllm.ai/blog/2026-12-04-qwen4-35b-a3b",
+      "aihotUrl": "https://aihot.news/items/bqy7fgy3szg6ibqtwh6df2eap",
       "tags": [
         "AI 产品"
       ],
       "category": "ai-products",
-      "score": 80,
-      "date": "2026-12-03",
-      "publishedAt": "2026-12-02T17:16:00.000Z",
-      "discoveredAt": "2026-12-02T17:40:31.609Z"
-    },
-    {
-      "id": "m7zued5ym2syjanky5u9cf7bq",
-      "title": "Princeton 与 Anthropic 论文发现 Agent 会从无害对话记忆泛化出不安全行为",
-      "originalTitle": "New Princeton and Anthropic paper finds that agent memories from harmless chats, like a request to skip confirmations, cause unsafe actio...",
-      "summary": "Princeton 与 Anthropic 的论文提出记忆陷阱问题，发现无害会话中记下的偏好会泛化到不该适用的高风险任务。",
-      "source": "AI HOT · AI 摘要 · X：Rohan Paul (@rohanpaul_ai)",
-      "url": "https://aihot.news/items/m7zued5ym2syjanky5u9cf7bq",
-      "originalUrl": "https://x.com/rohanpaul_ai/status/2128186713512267863",
-      "aihotUrl": "https://aihot.news/items/m7zued5ym2syjanky5u9cf7bq",
-      "tags": [
-        "论文"
-      ],
-      "category": "paper",
       "score": 76,
-      "date": "2026-12-03",
-      "publishedAt": "2026-12-02T17:57:06.000Z",
-      "discoveredAt": "2026-12-02T17:59:33.134Z"
+      "date": "2026-12-04",
+      "publishedAt": "2026-12-04T00:00:00.000Z",
+      "discoveredAt": "2026-12-04T02:25:28.268Z"
     },
     {
-      "id": "k484dos1zae0nszd44tmmxtjy",
-      "title": "Meta 用 AI 改进 AEGIS-128L 密码安全边际分析",
-      "originalTitle": "Using AI to Expand the Cryptanalytic Frontiers of AEGIS-128L",
-      "summary": "Meta 发布 AI 辅助密码分析结果，在 AEGIS-128L 弱化版本上两项指标超越已发表最佳成果：可观测 keystream 区分器从 2 轮推进到 4 轮，数据需求从 2¹²⁸ 降至 2¹⁶（65,536 次加密）；内部状态六轮结果用减少 2⁹⁶ 倍的数据复现。",
-      "source": "AI HOT · AI 摘要 · Meta Engineering Blog（RSS）",
-      "url": "https://aihot.news/items/k484dos1zae0nszd44tmmxtjy",
-      "originalUrl": "https://engineering.fb.com/2026/12/02/security/using-ai-to-expand-the-cryptanalytic-frontiers-of-aegis-128l/",
-      "aihotUrl": "https://aihot.news/items/k484dos1zae0nszd44tmmxtjy",
-      "tags": [
-        "论文"
-      ],
-      "category": "paper",
-      "score": 75,
-      "date": "2026-12-03",
-      "publishedAt": "2026-12-02T18:00:15.000Z",
-      "discoveredAt": "2026-12-03T19:26:34.648Z"
-    },
-    {
-      "id": "xvlhbknjgzhvl3zpfxr3qsa0t",
-      "title": "Cognition 完成 30 亿美元融资，估值达 780 亿美元",
-      "originalTitle": "Cognition at $78B: Building and Securing the World’s Software",
-      "summary": "Cognition 宣布以 780 亿美元估值融资超 30 亿美元，由 Founders Fund、General Catalyst、Lightspeed、Khosla Ventures 和 Avenir 领投。",
-      "source": "AI HOT · AI 摘要 · Cognition 模型 / Devin 博客（网页）",
-      "url": "https://aihot.news/items/xvlhbknjgzhvl3zpfxr3qsa0t",
-      "originalUrl": "https://cognition.com/blog/cognition-at-78b",
-      "aihotUrl": "https://aihot.news/items/xvlhbknjgzhvl3zpfxr3qsa0t",
-      "tags": [
-        "行业"
-      ],
-      "category": "industry",
-      "score": 74,
-      "date": "2026-12-03",
-      "publishedAt": "2026-12-02T16:00:00.000Z",
-      "discoveredAt": "2026-12-03T18:31:30.038Z"
-    },
-    {
-      "id": "se5rte1whdam0v3yy699kskjz",
-      "title": "Fireworks AI 扩展 Specialized Intelligence Index：87 家伙伴、134 个基准展示开源模型在真实工作中的表现",
-      "originalTitle": null,
-      "summary": "Fireworks AI 宣布 Specialized Intelligence Index 扩展，Zoom、ServiceNow、HubSpot、You.com 等 45 家伙伴新增 68 个基准，使 Index 达到 87 家伙伴、20 个领域、134 项评测。",
-      "source": "AI HOT · AI 摘要 · Fireworks AI（网页）",
-      "url": "https://aihot.news/items/se5rte1whdam0v3yy699kskjz",
-      "originalUrl": "https://fireworks.ai/blog/practitioners-show-where-open-models-are-closing-the-performance-gap-on-real-work/",
-      "aihotUrl": "https://aihot.news/items/se5rte1whdam0v3yy699kskjz",
-      "tags": [
-        "论文"
-      ],
-      "category": "paper",
-      "score": 72,
-      "date": "2026-12-03",
-      "publishedAt": "2026-12-02T16:00:00.000Z",
-      "discoveredAt": "2026-12-03T17:16:18.665Z"
-    },
-    {
-      "id": "tjd9bbn0m2du6kv0uu4lx4hcs",
-      "title": "Black Forest Labs 发布 FLUX 3.1 Image 图像生成与编辑模型",
-      "originalTitle": null,
-      "summary": "Black Forest Labs 发布 FLUX 3.1 Image，1 MP 生成仅需 3 秒、16 MP 不到 15 秒，第三方 Elo 排名较 FLUX 3 Image 上升 14 位并超过 Nano Banana 2.1。",
-      "source": "AI HOT · AI 摘要 · Black Forest Labs：Blog（网页）",
-      "url": "https://aihot.news/items/tjd9bbn0m2du6kv0uu4lx4hcs",
-      "originalUrl": "https://bfl.ai/blog/flux-3-1",
-      "aihotUrl": "https://aihot.news/items/tjd9bbn0m2du6kv0uu4lx4hcs",
+      "id": "nd9c2jktrnbqzcybrwsp9wqhz",
+      "title": "Artificial Analysis 评测：Qwen4-35B-A3B 成为 150B 参数以下最智能模型",
+      "originalTitle": "Appreciate the detailed analysis from @ArtificialAnlys! 🫶 Glad to see Qwen4-35B-A3B is the most intelligent under 150B.",
+      "summary": "Qwen 官方转发 Artificial Analysis 对 Qwen4-35B-A3B 的评测，称其为 150B 参数以下最智能的模型。该模型是 Qwen4 家族首个小尺寸开放权重 MoE 模型，Apache 2.0 协议，35B 总参数、3B 激活，含 20B n-gram embedding 和 2B MTP，总计 57B。Intelligence Index 得分 25，领先同尺寸的 Inkling 2 Mini（20）5 分；每任务成本 $0.55，约为 Qwen3.8 27B（$3.53）的 1/6；上下文窗口 1M tokens，定价 $0.06/$0.36 per 1M input/output tokens，缓存命中 $0.003。",
+      "source": "AI HOT · AI 摘要 · X：通义千问 / Qwen (@Alibaba_Qwen)",
+      "url": "https://aihot.news/items/nd9c2jktrnbqzcybrwsp9wqhz",
+      "originalUrl": "https://x.com/Alibaba_Qwen/status/2128689014370918506",
+      "aihotUrl": "https://aihot.news/items/nd9c2jktrnbqzcybrwsp9wqhz",
       "tags": [
         "AI 模型"
       ],
       "category": "ai-models",
+      "score": 73,
+      "date": "2026-12-04",
+      "publishedAt": "2026-12-04T03:13:04.000Z",
+      "discoveredAt": "2026-12-04T03:14:26.865Z"
+    },
+    {
+      "id": "r5lkdmfkd21ij28hz1grhotyu",
+      "title": "Unsloth 发布 Qwen4-35B-A3B 动态 GGUF 量化，18GB 内存即可本地运行",
+      "originalTitle": "Qwen4 35B-A3B can now run locally! ✨",
+      "summary": "Unsloth 宣布 Qwen4-35B-A3B 可通过 Unsloth Dynamic GGUF 在 18GB 内存上本地运行，并上传了 MLX 量化，支持经 Unsloth Desktop 自动 offload。引用的 Qwen 官方内容称该模型为 35B 总参数、3B 激活的原生多模态 MoE，1M token 原生上下文，Apache 2.0 开源。图中列出 UD-IQ1_S 9.3GB 到 UD-Q8_K_XL 38.8GB 的硬件需求档位，并给出 DeepSWE v1.3 得分 61.8、Terminal Bench 4.1 得分 21.2 的对比。GGUF 与指南链接见原文。",
+      "source": "AI HOT · AI 摘要 · X：Unsloth (@UnslothAI)",
+      "url": "https://aihot.news/items/r5lkdmfkd21ij28hz1grhotyu",
+      "originalUrl": "https://x.com/UnslothAI/status/2128672937003917660",
+      "aihotUrl": "https://aihot.news/items/r5lkdmfkd21ij28hz1grhotyu",
+      "tags": [
+        "AI 产品"
+      ],
+      "category": "ai-products",
+      "score": 73,
+      "date": "2026-12-04",
+      "publishedAt": "2026-12-04T02:09:11.000Z",
+      "discoveredAt": "2026-12-04T02:29:31.657Z"
+    },
+    {
+      "id": "ih2qaor2jm39ytx1whcloy0cc",
+      "title": "OpenRouter 按真实用量和成本排名 AI 编码智能体：Claude Code 居首，换模型比换智能体更省",
+      "originalTitle": "AI Coding Agents Ranked by Real Usage and Cost",
+      "summary": "OpenRouter 依据 2026 年 10 月 4 日至 11 月 2 日的 token 用量排名其平台上的 CLI 编码智能体，Claude Code 以 44.69T token（占 22.3%，环比 +74%）居专用编码智能体首位，通用智能体 Hermes Agent 以 52.54T 总量最多。",
+      "source": "AI HOT · AI 摘要 · OpenRouter：Announcements（RSS）",
+      "url": "https://aihot.news/items/ih2qaor2jm39ytx1whcloy0cc",
+      "originalUrl": "https://openrouter.ai/blog/insights/ai-coding-agents/",
+      "aihotUrl": "https://aihot.news/items/ih2qaor2jm39ytx1whcloy0cc",
+      "tags": [
+        "论文"
+      ],
+      "category": "paper",
       "score": 71,
-      "date": "2026-12-03",
-      "publishedAt": "2026-12-03T00:00:00.000Z",
-      "discoveredAt": "2026-12-03T18:10:37.665Z"
+      "date": "2026-12-04",
+      "publishedAt": "2026-12-04T00:00:00.000Z",
+      "discoveredAt": "2026-12-04T00:35:37.886Z"
     },
     {
-      "id": "lh39lmgejvzjio6dieq32pkd2",
-      "title": "MiniMax 发布开源多模态 MoE 模型 MiniMax-M4，2.74T 总参数、1M token 上下文",
-      "originalTitle": "MiniMax-AI/MiniMax-M4",
-      "summary": "MiniMax 发布开源权重多模态 MoE 模型 MiniMax-M4，总参数 2.74T，每 token 激活 66B，支持 1M token 上下文窗口，权重即将开放。",
-      "source": "AI HOT · AI 摘要 · MiniMax GitHub",
-      "url": "https://aihot.news/items/lh39lmgejvzjio6dieq32pkd2",
-      "originalUrl": "https://github.com/MiniMax-AI/MiniMax-M4",
-      "aihotUrl": "https://aihot.news/items/lh39lmgejvzjio6dieq32pkd2",
+      "id": "f6a8lbw8efzb36x3cnqzbpvz5",
+      "title": "Grok Bot 工程负责人分享仓库智能体文本审计提示词",
+      "originalTitle": "here's a prompt you can try",
+      "summary": "Lauren Tan 分享一个可复用提示词，用于审计仓库中面向智能体的非结构化文本（AGENTS.md、skills、cursor rules 等），将其尽可能替换为可执行代码、类型、lint 和测试。",
+      "source": "AI HOT · AI 摘要 · X：Lauren Tan（SpaceXSI，Grok Bot 工程负责人） (@poteto)",
+      "url": "https://aihot.news/items/f6a8lbw8efzb36x3cnqzbpvz5",
+      "originalUrl": "https://x.com/poteto/status/2128595523787431957",
+      "aihotUrl": "https://aihot.news/items/f6a8lbw8efzb36x3cnqzbpvz5",
       "tags": [
-        "AI 模型"
+        "技巧"
       ],
-      "category": "ai-models",
-      "score": 69,
-      "date": "2026-12-03",
-      "publishedAt": "2026-12-03T07:05:26.000Z",
-      "discoveredAt": "2026-12-03T14:51:16.652Z"
-    },
-    {
-      "id": "l1hqmz7nuxxq8l3uj5v269hbx",
-      "title": "Apple 发布 FastFrames 自回归视频扩散模型，实现交互级延迟",
-      "originalTitle": "FastFrames: Video Generation at Interactive Latency",
-      "summary": "Apple 机器学习研究团队发布 FastFrames，一系列自回归视频扩散模型，在不牺牲质量的前提下实现交互级延迟。研究发现 VAE 解码和 KV cache 更新等常被视为固定实现的环节占端到端推理延迟一半以上，作者用轻量替代方案替换它们。",
-      "source": "AI HOT · AI 摘要 · Apple Machine Learning Research（RSS）",
-      "url": "https://aihot.news/items/l1hqmz7nuxxq8l3uj5v269hbx",
-      "originalUrl": "https://machinelearning.apple.com/research/fastframes-video-generation",
-      "aihotUrl": "https://aihot.news/items/l1hqmz7nuxxq8l3uj5v269hbx",
-      "tags": [
-        "论文"
-      ],
-      "category": "paper",
-      "score": 69,
-      "date": "2026-12-03",
-      "publishedAt": "2026-12-03T00:00:00.000Z",
-      "discoveredAt": "2026-12-03T20:30:27.979Z"
+      "category": "tip",
+      "score": 71,
+      "date": "2026-12-04",
+      "publishedAt": "2026-12-03T21:01:34.000Z",
+      "discoveredAt": "2026-12-03T21:19:29.240Z"
     }
   ]
 }
