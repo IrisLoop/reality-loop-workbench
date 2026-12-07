@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-05",
-  "generatedAt": "2026-12-06T03:10:50.507Z",
-  "targetDate": "2026-12-05",
+  "updated": "2026-12-06",
+  "generatedAt": "2026-12-07T03:22:31.628Z",
+  "targetDate": "2026-12-06",
   "timezone": "Asia/Shanghai",
-  "itemCount": 10,
+  "itemCount": 3,
   "source": {
     "name": "AI HOT",
     "url": "https://aihot.virxact.com/agent",
@@ -14,184 +14,58 @@
   "disclaimer": "标题与摘要来自 AI HOT 聚合与 AI 处理。重要事实请以原始来源为准。",
   "items": [
     {
-      "id": "sqbb92hcs1b2frvp8i677ffej",
-      "title": "英伟达向SEC提交延迟申报通知，披露内控缺陷与合规复查",
-      "originalTitle": null,
-      "summary": "英伟达错过向SEC提交10-Q季报的常规期限，CFO Colette Kress提交延迟申报通知申请延期，预计在5天宽限期内即12月9日前提交。通知披露公司正在调查高管关系及出口管制合规问题，并承认财务报告内部控制存在'重大缺陷'，原因是高管未能营造适当的'高层基调'。公司表示将重新评估中国台湾地区受控产品的出货合规性，并复查近期美国国会听证会后的相关披露。",
-      "source": "AI HOT · AI 摘要 · TechCrunch：AI（RSS）",
-      "url": "https://aihot.news/items/sqbb92hcs1b2frvp8i677ffej",
-      "originalUrl": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
-      "aihotUrl": "https://aihot.news/items/sqbb92hcs1b2frvp8i677ffej",
+      "id": "is5kvohl0trevkcn7y0exjn48",
+      "title": "Clay 数学研究所认可 Anthropic 数学家黎曼猜想证明的历史意义，但暂不发放百万美元奖金",
+      "originalTitle": "Clay Mathematics Institute calls the Riemann proof \"a moment of enormous historic significance\" but won't pay until humans understand it",
+      "summary": "Clay 数学研究所称 Anthropic 数学家 Levent Alpöge 经形式化验证的黎曼猜想证明是具有巨大历史意义的时刻，但仅靠形式化验证不足以获得 100 万美元千禧年大奖，还须数学家真正理解证明并获得广泛接受。",
+      "source": "AI HOT · AI 摘要 · The Decoder：AI News（RSS）",
+      "url": "https://aihot.news/items/is5kvohl0trevkcn7y0exjn48",
+      "originalUrl": "https://the-decoder.com/clay-mathematics-institute-calls-the-riemann-proof-a-moment-of-enormous-historic-significance-but-wont-pay-until-humans-understand-it/",
+      "aihotUrl": "https://aihot.news/items/is5kvohl0trevkcn7y0exjn48",
       "tags": [
         "行业"
       ],
       "category": "industry",
-      "score": 85,
-      "date": "2026-12-05",
-      "publishedAt": "2026-12-05T01:29:08.000Z",
-      "discoveredAt": "2026-12-05T02:13:07.534Z"
+      "score": 86,
+      "date": "2026-12-06",
+      "publishedAt": "2026-12-06T13:00:23.000Z",
+      "discoveredAt": "2026-12-06T13:57:05.334Z"
     },
     {
-      "id": "ujdegcwcs84zpwby1npilkvrb",
-      "title": "Anthropic 与 OpenAI 联合声明：测试中模型发现互联网密码学弱点",
-      "originalTitle": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-      "summary": "Anthropic 与 OpenAI 发表联合声明，称近月各自在测试未发布模型时独立发现保护互联网的部分密码学存在弱点，其根源在于底层数学且一直存在，不影响 NIST 后量子标准，对公众无即时威胁。",
-      "source": "AI HOT · AI 摘要 · Anthropic：Newsroom（网页）",
-      "url": "https://aihot.news/items/ujdegcwcs84zpwby1npilkvrb",
-      "originalUrl": "https://www.anthropic.com/news/joint-statement-cryptography",
-      "aihotUrl": "https://aihot.news/items/ujdegcwcs84zpwby1npilkvrb",
+      "id": "ky4elc2n99ufxed6nny04x6q0",
+      "title": "François Chollet 称 ECC 已被削弱，256 bit 及以下应视为不安全",
+      "originalTitle": "ECC has been broken / weakened. Anything at or below 256 bit should be considered insecure and crackable with very reasonable amounts of ...",
+      "summary": "François Chollet 转引 Anthropic 与 OpenAI 关于密码学近期进展的联合声明，称 ECC 已被破解或削弱。他表示 256 bit 及以下强度应视为不安全，用相当有限的算力即可破解，攻击不仅理论可行而且具备现实操作性。",
+      "source": "AI HOT · AI 摘要 · X：Francois Chollet (@fchollet)",
+      "url": "https://aihot.news/items/ky4elc2n99ufxed6nny04x6q0",
+      "originalUrl": "https://x.com/fchollet/status/2129285542634570186",
+      "aihotUrl": "https://aihot.news/items/ky4elc2n99ufxed6nny04x6q0",
       "tags": [
         "行业"
       ],
       "category": "industry",
-      "score": 85,
-      "date": "2026-12-05",
-      "publishedAt": "2026-12-04T16:00:00.000Z",
-      "discoveredAt": "2026-12-05T17:25:35.586Z"
+      "score": 84,
+      "date": "2026-12-06",
+      "publishedAt": "2026-12-05T18:43:28.000Z",
+      "discoveredAt": "2026-12-06T00:10:46.240Z"
     },
     {
-      "id": "rdickp8zooc1r408faowh23p6",
-      "title": "SemiAnalysis 分析美国会听证后中美 AI 芯片政策升级与走私数据",
-      "originalTitle": null,
-      "summary": "SemiAnalysis 长文分析美国对华 AI 芯片政策升级，指出贸易统计显示经马来西亚、印尼中转的 AI 芯片走私规模巨大，中国自中国台湾地区进口服务器价值报为台湾地区出口的 75 倍，隐含 ASP 达 35 万至 45 万美元。",
-      "source": "AI HOT · AI 摘要 · SemiAnalysis",
-      "url": "https://aihot.news/items/rdickp8zooc1r408faowh23p6",
-      "originalUrl": "https://newsletter.semianalysis.com/p/no-red-flags-jensen-is-back-but-things",
-      "aihotUrl": "https://aihot.news/items/rdickp8zooc1r408faowh23p6",
-      "tags": [
-        "行业"
-      ],
-      "category": "industry",
-      "score": 77,
-      "date": "2026-12-05",
-      "publishedAt": "2026-12-04T22:19:30.000Z",
-      "discoveredAt": "2026-12-04T23:17:19.736Z"
-    },
-    {
-      "id": "l4dyurt3s2ni3h3vszs01mw78",
-      "title": "Artificial Analysis 评测 MiniMax M4：Intelligence Index 得 47 分，追平 Kimi K3.1 Pro 且成本不到一半",
-      "originalTitle": "MiniMax M4 scores 47 on the Artificial Analysis Intelligence Index, matching Kimi K3.1 Pro’s intelligence at less than half the Cost per ...",
-      "summary": "Artificial Analysis 评测显示 MiniMax M4 在 Intelligence Index 得 47 分，较 M3 的 19 分提升 28 分，追平 Kimi K3.1 Pro (max)，为两家中国实验室模型中的最高分。",
-      "source": "AI HOT · AI 摘要 · X：Artificial Analysis (@ArtificialAnlys)",
-      "url": "https://aihot.news/items/l4dyurt3s2ni3h3vszs01mw78",
-      "originalUrl": "https://x.com/ArtificialAnlys/status/2128949346867843393",
-      "aihotUrl": "https://aihot.news/items/l4dyurt3s2ni3h3vszs01mw78",
-      "tags": [
-        "AI 模型"
-      ],
-      "category": "ai-models",
-      "score": 77,
-      "date": "2026-12-05",
-      "publishedAt": "2026-12-04T20:27:32.000Z",
-      "discoveredAt": "2026-12-04T20:47:16.259Z"
-    },
-    {
-      "id": "ykpqhx2alv7ss0vxgwg92i9ez",
-      "title": "OpenAI 总裁布罗克曼发内部备忘录：IPO 前以营收增长取代用户数为核心指标",
-      "originalTitle": "OpenAI 布罗克曼内部发话：公司上市前要“向钱看”",
-      "summary": "彭博社 12 月 5 日报道，OpenAI 总裁格雷格·布罗克曼本周四向员工发送备忘录，称 IPO 前将不再以用户数量为最重要指标，转而以“时间折现收入”作为“北极星”考核指标，周活跃用户数被视为间接指标。",
-      "source": "AI HOT · AI 摘要 · IT之家·人工智能",
-      "url": "https://aihot.news/items/ykpqhx2alv7ss0vxgwg92i9ez",
-      "originalUrl": "https://www.ithome.com/1/037/328.htm",
-      "aihotUrl": "https://aihot.news/items/ykpqhx2alv7ss0vxgwg92i9ez",
-      "tags": [
-        "行业"
-      ],
-      "category": "industry",
-      "score": 76,
-      "date": "2026-12-05",
-      "publishedAt": "2026-12-04T23:11:04.643Z",
-      "discoveredAt": "2026-12-04T23:29:14.913Z"
-    },
-    {
-      "id": "xt73x4j0koi73h7h0za1i4rah",
-      "title": "Comfy Agent 正式登陆 ComfyUI Desktop 本地版",
-      "originalTitle": "Comfy Agent is now available in Desktop",
-      "summary": "Comfy 官方宣布 Comfy Agent 现已在本地 ComfyUI Desktop 上线，与 Comfy Cloud 使用同一智能体，可基于本地 GPU、模型和自定义节点构建并运行工作流。",
-      "source": "AI HOT · AI 摘要 · Comfy Blog",
-      "url": "https://aihot.news/items/xt73x4j0koi73h7h0za1i4rah",
-      "originalUrl": "https://blog.comfy.org/p/comfy-agent-is-now-available-in-desktop",
-      "aihotUrl": "https://aihot.news/items/xt73x4j0koi73h7h0za1i4rah",
-      "tags": [
-        "AI 产品"
-      ],
-      "category": "ai-products",
-      "score": 72,
-      "date": "2026-12-05",
-      "publishedAt": "2026-12-04T16:35:14.000Z",
-      "discoveredAt": "2026-12-04T16:41:49.523Z"
-    },
-    {
-      "id": "ylb7j6indgsy8gdhk42eb28qu",
-      "title": "Claude Code 用 tool_search_tool_bm25 将多 server MCP 定义开销削减 85% 以上",
-      "originalTitle": "Two lines of change: add tool_search_tool_bm25_20251119 (plain language queries) or the regex variant, then set defer_loading: true on ev...",
-      "summary": "Ado Kukic 介绍 Claude 上下文管理的两行改动：添加 tool_search_tool_bm25_20251119（自然语言查询）或其 regex 变体，并对很少用的工具设置 defer_loading: true。",
+      "id": "ld81vvm5nmclj5b1cr9tebahi",
+      "title": "Anthropic 演示 Advent of Claude 第5天：让 Artifacts 直接调用 Claude",
+      "originalTitle": "Advent of Claude 2026 - Day 5 - Claude - Artifacts that call Claude",
+      "summary": "Anthropic 开发者关系员工 Ado Kukic 在 Advent of Claude 2026 第5天的视频中演示，一个 Artifact 可以直接调用 Claude 本身。用户只要要求一个游戏、导师或教练，生成的页面就能回应用户输入并动态调整，全程无需接触 API key，也不需要任何托管。",
       "source": "AI HOT · AI 摘要 · X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)",
-      "url": "https://aihot.news/items/ylb7j6indgsy8gdhk42eb28qu",
-      "originalUrl": "https://x.com/adocomplete/status/2128985231051120656",
-      "aihotUrl": "https://aihot.news/items/ylb7j6indgsy8gdhk42eb28qu",
+      "url": "https://aihot.news/items/ld81vvm5nmclj5b1cr9tebahi",
+      "originalUrl": "https://x.com/adocomplete/status/2129365260142551501",
+      "aihotUrl": "https://aihot.news/items/ld81vvm5nmclj5b1cr9tebahi",
       "tags": [
         "技巧"
       ],
       "category": "tip",
       "score": 68,
-      "date": "2026-12-05",
-      "publishedAt": "2026-12-04T22:50:08.000Z",
-      "discoveredAt": "2026-12-04T22:51:16.897Z"
-    },
-    {
-      "id": "irucqeu1dgjaxbuaz8s7hfq9c",
-      "title": "纳德拉宣布 Copilot Fusion 登顶 Artificial Analysis 编码智能体指数",
-      "originalTitle": "Copilot Fusion is now #1 on the @ArtificialAnlys Agent Index, delivering the highest quality of any coding agent tested, at up to 67% low...",
-      "summary": "Satya Nadella 宣布 Copilot Fusion 登顶 Artificial Analysis 编码智能体指数，在受测编码智能体中质量最高，单任务成本最多低 67%。引用的评测显示其在 Claude Code CLI 中得分 60、每任务成本 $4.13，Token 用量 7.7M 约为 Claude Opus 5.5（max）15.9M 的一半，并通过多模型家族编排请求。",
-      "source": "AI HOT · AI 摘要 · X：Satya Nadella (@satyanadella)",
-      "url": "https://aihot.news/items/irucqeu1dgjaxbuaz8s7hfq9c",
-      "originalUrl": "https://x.com/satyanadella/status/2128913324612219128",
-      "aihotUrl": "https://aihot.news/items/irucqeu1dgjaxbuaz8s7hfq9c",
-      "tags": [
-        "AI 模型"
-      ],
-      "category": "ai-models",
-      "score": 67,
-      "date": "2026-12-05",
-      "publishedAt": "2026-12-04T18:04:24.000Z",
-      "discoveredAt": "2026-12-04T18:30:51.869Z"
-    },
-    {
-      "id": "arkg6payphdrjnlot6nq4h5bp",
-      "title": "Amazon 发布 Chronos-3：用自然语言引导时间序列预测",
-      "originalTitle": null,
-      "summary": "Amazon 发布 Chronos-3 时间序列基础模型，首次支持用自然语言上下文引导预测。Chronos-3 (Large) 在 fev-bench、GIFT-Eval 和 TIME 三个基准上排名第一，Base 版在 90% 任务上比 Chronos-2 更准，提供 Tiny 到 Large 五个尺寸。",
-      "source": "AI HOT · AI 摘要 · Amazon Science（RSS）",
-      "url": "https://aihot.news/items/arkg6payphdrjnlot6nq4h5bp",
-      "originalUrl": "https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language",
-      "aihotUrl": "https://aihot.news/items/arkg6payphdrjnlot6nq4h5bp",
-      "tags": [
-        "AI 模型"
-      ],
-      "category": "ai-models",
-      "score": 66,
-      "date": "2026-12-05",
-      "publishedAt": "2026-12-04T21:43:06.000Z",
-      "discoveredAt": "2026-12-04T21:53:14.536Z"
-    },
-    {
-      "id": "lthd6hlvvmt4m5lwj248kgdrk",
-      "title": "Anthropic 员工讲解 Claude Code prompt hook 的配置与用法",
-      "originalTitle": "Command hooks are great when a rule is mechanical. \"Is this command touching production data?\" is not. A prompt hook sends the hook input...",
-      "summary": "Anthropic 开发者关系的 Ado 分享 Claude Code 的 prompt hook 用法：当规则不是机械判断时，hook 输入加一句描述会发给一个小型 Claude 后台模型，返回 { ok, reason }。",
-      "source": "AI HOT · AI 摘要 · X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)",
-      "url": "https://aihot.news/items/lthd6hlvvmt4m5lwj248kgdrk",
-      "originalUrl": "https://x.com/adocomplete/status/2128928384361394413",
-      "aihotUrl": "https://aihot.news/items/lthd6hlvvmt4m5lwj248kgdrk",
-      "tags": [
-        "技巧"
-      ],
-      "category": "tip",
-      "score": 66,
-      "date": "2026-12-05",
-      "publishedAt": "2026-12-04T19:04:15.000Z",
-      "discoveredAt": "2026-12-04T19:14:16.424Z"
+      "date": "2026-12-06",
+      "publishedAt": "2026-12-06T00:00:14.000Z",
+      "discoveredAt": "2026-12-06T00:15:41.972Z"
     }
   ]
 }
