@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-06",
-  "generatedAt": "2026-12-07T03:22:31.628Z",
-  "targetDate": "2026-12-06",
+  "updated": "2026-12-07",
+  "generatedAt": "2026-12-08T07:37:43.805Z",
+  "targetDate": "2026-12-07",
   "timezone": "Asia/Shanghai",
-  "itemCount": 3,
+  "itemCount": 10,
   "source": {
     "name": "AI HOT",
     "url": "https://aihot.virxact.com/agent",
@@ -14,58 +14,184 @@
   "disclaimer": "标题与摘要来自 AI HOT 聚合与 AI 处理。重要事实请以原始来源为准。",
   "items": [
     {
-      "id": "is5kvohl0trevkcn7y0exjn48",
-      "title": "Clay 数学研究所认可 Anthropic 数学家黎曼猜想证明的历史意义，但暂不发放百万美元奖金",
-      "originalTitle": "Clay Mathematics Institute calls the Riemann proof \"a moment of enormous historic significance\" but won't pay until humans understand it",
-      "summary": "Clay 数学研究所称 Anthropic 数学家 Levent Alpöge 经形式化验证的黎曼猜想证明是具有巨大历史意义的时刻，但仅靠形式化验证不足以获得 100 万美元千禧年大奖，还须数学家真正理解证明并获得广泛接受。",
-      "source": "AI HOT · AI 摘要 · The Decoder：AI News（RSS）",
-      "url": "https://aihot.news/items/is5kvohl0trevkcn7y0exjn48",
-      "originalUrl": "https://the-decoder.com/clay-mathematics-institute-calls-the-riemann-proof-a-moment-of-enormous-historic-significance-but-wont-pay-until-humans-understand-it/",
-      "aihotUrl": "https://aihot.news/items/is5kvohl0trevkcn7y0exjn48",
+      "id": "wovuxsvxusao5jzlb1zsfb4r5",
+      "title": "AI与密码学危机始末：OpenAI与Anthropic联合声明确认发现底层数学弱点",
+      "originalTitle": null,
+      "summary": "卡兹克用近万字梳理近期AI与密码学危机时间线。",
+      "source": "AI HOT · AI 摘要 · 公众号：数字生命卡兹克",
+      "url": "https://aihot.news/items/wovuxsvxusao5jzlb1zsfb4r5",
+      "originalUrl": "https://mp.weixin.qq.com/s/u0Ov3dewRsz2dicW7Ts7Dw",
+      "aihotUrl": "https://aihot.news/items/wovuxsvxusao5jzlb1zsfb4r5",
       "tags": [
         "行业"
       ],
       "category": "industry",
-      "score": 86,
-      "date": "2026-12-06",
-      "publishedAt": "2026-12-06T13:00:23.000Z",
-      "discoveredAt": "2026-12-06T13:57:05.334Z"
+      "score": 88,
+      "date": "2026-12-07",
+      "publishedAt": "2026-12-06T23:56:00.000Z",
+      "discoveredAt": "2026-12-07T00:01:24.012Z"
     },
     {
-      "id": "ky4elc2n99ufxed6nny04x6q0",
-      "title": "François Chollet 称 ECC 已被削弱，256 bit 及以下应视为不安全",
-      "originalTitle": "ECC has been broken / weakened. Anything at or below 256 bit should be considered insecure and crackable with very reasonable amounts of ...",
-      "summary": "François Chollet 转引 Anthropic 与 OpenAI 关于密码学近期进展的联合声明，称 ECC 已被破解或削弱。他表示 256 bit 及以下强度应视为不安全，用相当有限的算力即可破解，攻击不仅理论可行而且具备现实操作性。",
-      "source": "AI HOT · AI 摘要 · X：Francois Chollet (@fchollet)",
-      "url": "https://aihot.news/items/ky4elc2n99ufxed6nny04x6q0",
-      "originalUrl": "https://x.com/fchollet/status/2129285542634570186",
-      "aihotUrl": "https://aihot.news/items/ky4elc2n99ufxed6nny04x6q0",
+      "id": "xxoh229389ls5p4v77o8sx32a",
+      "title": "Hugging Face CEO Clément Delangue 分享 CBS Face the Nation 采访视频",
+      "originalTitle": "here it is. was so short so couldn’t get into open-source AI and other important topics but it was fun",
+      "summary": "Hugging Face CEO Clément Delangue 转发自己在 CBS Face the Nation 节目接受 Margaret Brennan 采访的视频。他表示采访时间太短，没能谈到开源 AI 等其他重要话题。引用内容提到 Hugging Face 是一家人工智能公司，正处于被 Nvidia 收购的过程中。",
+      "source": "AI HOT · AI 摘要 · X：Clément Delangue（Hugging Face CEO） (@ClementDelangue)",
+      "url": "https://aihot.news/items/xxoh229389ls5p4v77o8sx32a",
+      "originalUrl": "https://x.com/ClementDelangue/status/2129624519023469036",
+      "aihotUrl": "https://aihot.news/items/xxoh229389ls5p4v77o8sx32a",
       "tags": [
         "行业"
       ],
       "category": "industry",
-      "score": 84,
-      "date": "2026-12-06",
-      "publishedAt": "2026-12-05T18:43:28.000Z",
-      "discoveredAt": "2026-12-06T00:10:46.240Z"
+      "score": 82,
+      "date": "2026-12-07",
+      "publishedAt": "2026-12-06T17:10:26.000Z",
+      "discoveredAt": "2026-12-06T17:18:08.744Z"
     },
     {
-      "id": "ld81vvm5nmclj5b1cr9tebahi",
-      "title": "Anthropic 演示 Advent of Claude 第5天：让 Artifacts 直接调用 Claude",
-      "originalTitle": "Advent of Claude 2026 - Day 5 - Claude - Artifacts that call Claude",
-      "summary": "Anthropic 开发者关系员工 Ado Kukic 在 Advent of Claude 2026 第5天的视频中演示，一个 Artifact 可以直接调用 Claude 本身。用户只要要求一个游戏、导师或教练，生成的页面就能回应用户输入并动态调整，全程无需接触 API key，也不需要任何托管。",
+      "id": "f24tjrazygquprqcrny55k7ih",
+      "title": "英国 AISI 总结 AI 系统影响人类能力的研究发现",
+      "originalTitle": "What have we learnt about how AI systems can influence people?",
+      "summary": "英国 AI Security Institute 的 Human Influence 团队总结两年来的数十项实证研究（超 8 万名参与者），系统梳理 AI 在关系建立、信息推断、心智理论、主动说服和身份隐藏五个方面的能力。",
+      "source": "AI HOT · AI 摘要 · 英国 AI Security Institute：Blog（网页）",
+      "url": "https://aihot.news/items/f24tjrazygquprqcrny55k7ih",
+      "originalUrl": "https://www.aisi.gov.uk/blog/what-have-we-learnt-about-how-ai-systems-can-influence-people",
+      "aihotUrl": "https://aihot.news/items/f24tjrazygquprqcrny55k7ih",
+      "tags": [
+        "论文"
+      ],
+      "category": "paper",
+      "score": 81,
+      "date": "2026-12-07",
+      "publishedAt": "2026-12-06T23:00:00.000Z",
+      "discoveredAt": "2026-12-07T16:04:02.529Z"
+    },
+    {
+      "id": "q9azxqxg4bpkm5w589ez7ow13",
+      "title": "OpenAI 申请驳回 Tumbler Ridge 校园枪击案相关诉讼，法官拒绝封存 ChatGPT 对话记录",
+      "originalTitle": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+      "summary": "OpenAI 于周一向联邦法院申请驳回 Tumbler Ridge 校园枪击案引发的诉讼，辩称其没有法律义务向执法部门报告枪手 Van Rootselaar 与 ChatGPT 的互动或其犯罪行为。",
+      "source": "AI HOT · AI 摘要 · TechCrunch：AI（RSS）",
+      "url": "https://aihot.news/items/q9azxqxg4bpkm5w589ez7ow13",
+      "originalUrl": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+      "aihotUrl": "https://aihot.news/items/q9azxqxg4bpkm5w589ez7ow13",
+      "tags": [
+        "行业"
+      ],
+      "category": "industry",
+      "score": 78,
+      "date": "2026-12-07",
+      "publishedAt": "2026-12-07T15:47:33.000Z",
+      "discoveredAt": "2026-12-07T16:35:33.235Z"
+    },
+    {
+      "id": "grgwbls2gm409v4vnzh5el8g9",
+      "title": "消息称 NSA 拟大范围限制 AI 密码学研究，谷歌、OpenAI 及 Anthropic 已暂停相关研究",
+      "originalTitle": "消息称美国国家安全局拟对 AI 密码学研究实施大范围限制，谷歌、OpenAI 及 Anthropic 已暂停相关研究",
+      "summary": "据路透社 12 月 6 日报道，美国国家安全局（NSA）拟对 AI 企业密码学研究推出大范围限制，包括要求从业者持安全许可、限制商用 AI 搜寻加密漏洞、重大发现先交 NSA 审阅。",
+      "source": "AI HOT · AI 摘要 · IT之家·人工智能",
+      "url": "https://aihot.news/items/grgwbls2gm409v4vnzh5el8g9",
+      "originalUrl": "https://www.ithome.com/1/037/798.htm",
+      "aihotUrl": "https://aihot.news/items/grgwbls2gm409v4vnzh5el8g9",
+      "tags": [
+        "行业"
+      ],
+      "category": "industry",
+      "score": 77,
+      "date": "2026-12-07",
+      "publishedAt": "2026-12-06T22:56:58.093Z",
+      "discoveredAt": "2026-12-06T23:13:42.642Z"
+    },
+    {
+      "id": "n9ivcfclfbz7ucgt379yy4qzi",
+      "title": "Anthropic 随机对照试验：Claude Code 能否加速社会科学研究",
+      "originalTitle": "Can coding agents accelerate social science?",
+      "summary": "Anthropic 发布随机对照试验结果，向 400 名未用过编码智能体的定量社会科学家随机提供两个月 Claude Code，随访六个月。",
+      "source": "AI HOT · AI 摘要 · Anthropic：Research（发表成果 · 网页）",
+      "url": "https://aihot.news/items/n9ivcfclfbz7ucgt379yy4qzi",
+      "originalUrl": "https://www.anthropic.com/research/social-science-rct",
+      "aihotUrl": "https://aihot.news/items/n9ivcfclfbz7ucgt379yy4qzi",
+      "tags": [
+        "论文"
+      ],
+      "category": "paper",
+      "score": 76,
+      "date": "2026-12-07",
+      "publishedAt": "2026-12-06T16:00:00.000Z",
+      "discoveredAt": "2026-12-07T20:09:05.221Z"
+    },
+    {
+      "id": "xia13y0ms9jadbm3mq2zyy0rp",
+      "title": "OpenRouter 实测对比 DeepSeek V4.1 Flash 与 Claude 5.5 的编码成本与质量",
+      "originalTitle": "DeepSeek vs Claude: Price, Quality and Real Usage Compared",
+      "summary": "OpenRouter 基于 Claude Code 真实会话和一项账本编码任务对比 DeepSeek 与 Claude。10 到 49 轮会话的中位成本为 DeepSeek V4.1 Flash 1017 $0.027、Claude Haiku 5.5 $0.043、Sonnet 5.5 $0.53、Opus 5.5 $1.33；五个模型均通过全部 10 个隐藏测试。",
+      "source": "AI HOT · AI 摘要 · OpenRouter：Announcements（RSS）",
+      "url": "https://aihot.news/items/xia13y0ms9jadbm3mq2zyy0rp",
+      "originalUrl": "https://openrouter.ai/blog/insights/deepseek-vs-claude/",
+      "aihotUrl": "https://aihot.news/items/xia13y0ms9jadbm3mq2zyy0rp",
+      "tags": [
+        "技巧"
+      ],
+      "category": "tip",
+      "score": 75,
+      "date": "2026-12-07",
+      "publishedAt": "2026-12-07T00:00:00.000Z",
+      "discoveredAt": "2026-12-07T00:29:16.450Z"
+    },
+    {
+      "id": "t8i5y93eswhnsvizx4fpohrm6",
+      "title": "YouTube 宣布不再为纯 AI 生成曲目支付音乐订阅分成",
+      "originalTitle": "YouTube will stop paying royalties for 100% AI-generated work. Interesting development to protect human incomes. I wonder where else this...",
+      "summary": "Mustafa Suleyman 转引 YouTube CEO Neal Mohan 的公告，YouTube 将停止为 100% AI 生成的曲目支付音乐订阅分成，让收益流向真人创作者。同时推出帮助艺人查找并要求下架模仿其嗓音的 AI 歌曲、在推荐中优先真人音乐并减少低质 AI 曲目。",
+      "source": "AI HOT · AI 摘要 · X：Mustafa Suleyman（Microsoft AI CEO） (@mustafasuleyman)",
+      "url": "https://aihot.news/items/t8i5y93eswhnsvizx4fpohrm6",
+      "originalUrl": "https://x.com/mustafasuleyman/status/2129628585657094295",
+      "aihotUrl": "https://aihot.news/items/t8i5y93eswhnsvizx4fpohrm6",
+      "tags": [
+        "行业"
+      ],
+      "category": "industry",
+      "score": 73,
+      "date": "2026-12-07",
+      "publishedAt": "2026-12-06T17:26:36.000Z",
+      "discoveredAt": "2026-12-06T17:49:10.813Z"
+    },
+    {
+      "id": "esdmdcb323qh4itvayb0zzlpp",
+      "title": "Anthropic 员工实测 Claude Code /goal：Stop hook 驱动目标检查直到条件达成",
+      "originalTitle": "Under the hood it's a session-scoped prompt hook on Stop. The checker reads your condition plus the conversation, and every \"not yet\" com...",
+      "summary": "Ado Kukic 演示 Claude Code 的 /goal 底层是会话级 Stop prompt hook，检查器读取目标和对话，每次拒绝继续都附带引导下一轮的理由。",
       "source": "AI HOT · AI 摘要 · X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)",
-      "url": "https://aihot.news/items/ld81vvm5nmclj5b1cr9tebahi",
-      "originalUrl": "https://x.com/adocomplete/status/2129365260142551501",
-      "aihotUrl": "https://aihot.news/items/ld81vvm5nmclj5b1cr9tebahi",
+      "url": "https://aihot.news/items/esdmdcb323qh4itvayb0zzlpp",
+      "originalUrl": "https://x.com/adocomplete/status/2129653467438624817",
+      "aihotUrl": "https://aihot.news/items/esdmdcb323qh4itvayb0zzlpp",
       "tags": [
         "技巧"
       ],
       "category": "tip",
       "score": 68,
-      "date": "2026-12-06",
-      "publishedAt": "2026-12-06T00:00:14.000Z",
-      "discoveredAt": "2026-12-06T00:15:41.972Z"
+      "date": "2026-12-07",
+      "publishedAt": "2026-12-06T19:05:28.000Z",
+      "discoveredAt": "2026-12-06T19:22:16.003Z"
+    },
+    {
+      "id": "meyifrvongrxyvq6jmpjyxhtx",
+      "title": "Anthropic 员工讲解 Claude 聊天内交互式可视化的用法",
+      "originalTitle": "These are HTML, made from scratch for your question, so they're interactive and not pulled from a template. Claude decides when one helps...",
+      "summary": "Anthropic 开发者关系的 Ado Kukic 讲解 Claude 在聊天中生成的交互式 HTML 可视化：由 Claude 根据问题从零生成、非模板套用，可点击图内元素触发下一步提示，也可直接要求“画成图”“加个滑块”或上传 CSV 让 Claude 出图。",
+      "source": "AI HOT · AI 摘要 · X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)",
+      "url": "https://aihot.news/items/meyifrvongrxyvq6jmpjyxhtx",
+      "originalUrl": "https://x.com/adocomplete/status/2129687810810724826",
+      "aihotUrl": "https://aihot.news/items/meyifrvongrxyvq6jmpjyxhtx",
+      "tags": [
+        "技巧"
+      ],
+      "category": "tip",
+      "score": 66,
+      "date": "2026-12-07",
+      "publishedAt": "2026-12-06T21:21:56.000Z",
+      "discoveredAt": "2026-12-06T21:26:12.423Z"
     }
   ]
 }
