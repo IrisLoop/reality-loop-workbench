@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-07",
-  "generatedAt": "2026-12-08T07:37:43.805Z",
-  "targetDate": "2026-12-07",
+  "updated": "2026-12-08",
+  "generatedAt": "2026-12-09T06:40:28.436Z",
+  "targetDate": "2026-12-08",
   "timezone": "Asia/Shanghai",
   "itemCount": 10,
   "source": {
@@ -14,184 +14,184 @@
   "disclaimer": "标题与摘要来自 AI HOT 聚合与 AI 处理。重要事实请以原始来源为准。",
   "items": [
     {
-      "id": "wovuxsvxusao5jzlb1zsfb4r5",
-      "title": "AI与密码学危机始末：OpenAI与Anthropic联合声明确认发现底层数学弱点",
-      "originalTitle": null,
-      "summary": "卡兹克用近万字梳理近期AI与密码学危机时间线。",
-      "source": "AI HOT · AI 摘要 · 公众号：数字生命卡兹克",
-      "url": "https://aihot.news/items/wovuxsvxusao5jzlb1zsfb4r5",
-      "originalUrl": "https://mp.weixin.qq.com/s/u0Ov3dewRsz2dicW7Ts7Dw",
-      "aihotUrl": "https://aihot.news/items/wovuxsvxusao5jzlb1zsfb4r5",
+      "id": "ird94foverpioc7i9ypcc8lop",
+      "title": "Google DeepMind 发布图像模型 Nano Banana 3，主打精确编辑与分层控制",
+      "originalTitle": "Nano Banana 3 brings precise creative control to your images",
+      "summary": "Google DeepMind 发布图像模型 Nano Banana 3，主打精确编辑：可通过点击或提示词隔离单个物体编辑，把平面图拆成背景、物体、文字等图层，并支持透明背景、hex 精确取色、SVG 可编辑文本和场景自适应效果。",
+      "source": "AI HOT · AI 摘要 · Google DeepMind：Blog（RSS）",
+      "url": "https://aihot.news/items/ird94foverpioc7i9ypcc8lop",
+      "originalUrl": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+      "aihotUrl": "https://aihot.news/items/ird94foverpioc7i9ypcc8lop",
       "tags": [
-        "行业"
+        "AI 产品"
       ],
-      "category": "industry",
-      "score": 88,
-      "date": "2026-12-07",
-      "publishedAt": "2026-12-06T23:56:00.000Z",
-      "discoveredAt": "2026-12-07T00:01:24.012Z"
+      "category": "ai-products",
+      "score": 84,
+      "date": "2026-12-08",
+      "publishedAt": "2026-12-08T14:20:38.000Z",
+      "discoveredAt": "2026-12-08T17:01:17.931Z"
     },
     {
-      "id": "xxoh229389ls5p4v77o8sx32a",
-      "title": "Hugging Face CEO Clément Delangue 分享 CBS Face the Nation 采访视频",
-      "originalTitle": "here it is. was so short so couldn’t get into open-source AI and other important topics but it was fun",
-      "summary": "Hugging Face CEO Clément Delangue 转发自己在 CBS Face the Nation 节目接受 Margaret Brennan 采访的视频。他表示采访时间太短，没能谈到开源 AI 等其他重要话题。引用内容提到 Hugging Face 是一家人工智能公司，正处于被 Nvidia 收购的过程中。",
-      "source": "AI HOT · AI 摘要 · X：Clément Delangue（Hugging Face CEO） (@ClementDelangue)",
-      "url": "https://aihot.news/items/xxoh229389ls5p4v77o8sx32a",
-      "originalUrl": "https://x.com/ClementDelangue/status/2129624519023469036",
-      "aihotUrl": "https://aihot.news/items/xxoh229389ls5p4v77o8sx32a",
+      "id": "hn1zhutmbcpt8d4me3s1155nh",
+      "title": "GitHub Copilot Fusion 正式发布，编码智能体榜单登顶且成本约为 Claude Code 三分之一",
+      "originalTitle": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+      "summary": "GitHub 宣布 Copilot Fusion 正式可用，面向所有 Copilot 计划开放，提供 Standard、High、Max 三档努力等级。",
+      "source": "AI HOT · AI 摘要 · GitHub Blog",
+      "url": "https://aihot.news/items/hn1zhutmbcpt8d4me3s1155nh",
+      "originalUrl": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+      "aihotUrl": "https://aihot.news/items/hn1zhutmbcpt8d4me3s1155nh",
       "tags": [
-        "行业"
+        "AI 产品"
       ],
-      "category": "industry",
-      "score": 82,
-      "date": "2026-12-07",
-      "publishedAt": "2026-12-06T17:10:26.000Z",
-      "discoveredAt": "2026-12-06T17:18:08.744Z"
-    },
-    {
-      "id": "f24tjrazygquprqcrny55k7ih",
-      "title": "英国 AISI 总结 AI 系统影响人类能力的研究发现",
-      "originalTitle": "What have we learnt about how AI systems can influence people?",
-      "summary": "英国 AI Security Institute 的 Human Influence 团队总结两年来的数十项实证研究（超 8 万名参与者），系统梳理 AI 在关系建立、信息推断、心智理论、主动说服和身份隐藏五个方面的能力。",
-      "source": "AI HOT · AI 摘要 · 英国 AI Security Institute：Blog（网页）",
-      "url": "https://aihot.news/items/f24tjrazygquprqcrny55k7ih",
-      "originalUrl": "https://www.aisi.gov.uk/blog/what-have-we-learnt-about-how-ai-systems-can-influence-people",
-      "aihotUrl": "https://aihot.news/items/f24tjrazygquprqcrny55k7ih",
-      "tags": [
-        "论文"
-      ],
-      "category": "paper",
-      "score": 81,
-      "date": "2026-12-07",
-      "publishedAt": "2026-12-06T23:00:00.000Z",
-      "discoveredAt": "2026-12-07T16:04:02.529Z"
-    },
-    {
-      "id": "q9azxqxg4bpkm5w589ez7ow13",
-      "title": "OpenAI 申请驳回 Tumbler Ridge 校园枪击案相关诉讼，法官拒绝封存 ChatGPT 对话记录",
-      "originalTitle": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
-      "summary": "OpenAI 于周一向联邦法院申请驳回 Tumbler Ridge 校园枪击案引发的诉讼，辩称其没有法律义务向执法部门报告枪手 Van Rootselaar 与 ChatGPT 的互动或其犯罪行为。",
-      "source": "AI HOT · AI 摘要 · TechCrunch：AI（RSS）",
-      "url": "https://aihot.news/items/q9azxqxg4bpkm5w589ez7ow13",
-      "originalUrl": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
-      "aihotUrl": "https://aihot.news/items/q9azxqxg4bpkm5w589ez7ow13",
-      "tags": [
-        "行业"
-      ],
-      "category": "industry",
+      "category": "ai-products",
       "score": 78,
-      "date": "2026-12-07",
-      "publishedAt": "2026-12-07T15:47:33.000Z",
-      "discoveredAt": "2026-12-07T16:35:33.235Z"
+      "date": "2026-12-08",
+      "publishedAt": "2026-12-07T16:54:29.000Z",
+      "discoveredAt": "2026-12-07T17:13:36.646Z"
     },
     {
-      "id": "grgwbls2gm409v4vnzh5el8g9",
-      "title": "消息称 NSA 拟大范围限制 AI 密码学研究，谷歌、OpenAI 及 Anthropic 已暂停相关研究",
-      "originalTitle": "消息称美国国家安全局拟对 AI 密码学研究实施大范围限制，谷歌、OpenAI 及 Anthropic 已暂停相关研究",
-      "summary": "据路透社 12 月 6 日报道，美国国家安全局（NSA）拟对 AI 企业密码学研究推出大范围限制，包括要求从业者持安全许可、限制商用 AI 搜寻加密漏洞、重大发现先交 NSA 审阅。",
-      "source": "AI HOT · AI 摘要 · IT之家·人工智能",
-      "url": "https://aihot.news/items/grgwbls2gm409v4vnzh5el8g9",
-      "originalUrl": "https://www.ithome.com/1/037/798.htm",
-      "aihotUrl": "https://aihot.news/items/grgwbls2gm409v4vnzh5el8g9",
+      "id": "s8gkkfb024qfp3chqtkcgly37",
+      "title": "Anthropic 解析 Claude agent harness 反模式并发布 harness-audit 与 prompt-audit 审计命令",
+      "originalTitle": "Unhobbling agent harnesses",
+      "summary": "Anthropic 开发者博客总结了几类拖累新版 Claude 的 harness 反模式，包括验证仪式、冗余评审、推理脚手架、固定流程、狭窄工具、强制子智能体分工和过小 token 预算等，并在 support-desk 基准上量化其代价，如逐次工具调用评审使单票成本升约 89%，强制委派专家升约 55%。",
+      "source": "AI HOT · AI 摘要 · Anthropic：Claude.dev 开发者博客（RSS）",
+      "url": "https://aihot.news/items/s8gkkfb024qfp3chqtkcgly37",
+      "originalUrl": "https://claude.dev/blog/unhobbling-agent-harnesses/",
+      "aihotUrl": "https://aihot.news/items/s8gkkfb024qfp3chqtkcgly37",
       "tags": [
-        "行业"
+        "技巧"
       ],
-      "category": "industry",
-      "score": 77,
-      "date": "2026-12-07",
-      "publishedAt": "2026-12-06T22:56:58.093Z",
-      "discoveredAt": "2026-12-06T23:13:42.642Z"
+      "category": "tip",
+      "score": 76,
+      "date": "2026-12-08",
+      "publishedAt": "2026-12-08T12:00:00.000Z",
+      "discoveredAt": "2026-12-08T18:00:16.144Z"
     },
     {
-      "id": "n9ivcfclfbz7ucgt379yy4qzi",
-      "title": "Anthropic 随机对照试验：Claude Code 能否加速社会科学研究",
-      "originalTitle": "Can coding agents accelerate social science?",
-      "summary": "Anthropic 发布随机对照试验结果，向 400 名未用过编码智能体的定量社会科学家随机提供两个月 Claude Code，随访六个月。",
-      "source": "AI HOT · AI 摘要 · Anthropic：Research（发表成果 · 网页）",
-      "url": "https://aihot.news/items/n9ivcfclfbz7ucgt379yy4qzi",
-      "originalUrl": "https://www.anthropic.com/research/social-science-rct",
-      "aihotUrl": "https://aihot.news/items/n9ivcfclfbz7ucgt379yy4qzi",
+      "id": "mubutyih473hx06juaj7ii87n",
+      "title": "Anthropic 分享 PR 每 45 天翻倍后如何让代码审查跟上",
+      "originalTitle": "Our PRs doubled every 45 days. Here's how code review kept up.",
+      "summary": "Anthropic 工程师 Mohamed Hegazy 介绍其合并 PR 数量 23 周增长超过 12 倍（周合并量从 3,099 升至 38,876）、Claude Code 和 Claude 应用 PR 约每 45 天翻倍后，代码审查体系如何跟上。",
+      "source": "AI HOT · AI 摘要 · Anthropic：Claude.dev 开发者博客（RSS）",
+      "url": "https://aihot.news/items/mubutyih473hx06juaj7ii87n",
+      "originalUrl": "https://claude.dev/blog/our-prs-doubled-every-45-days/",
+      "aihotUrl": "https://aihot.news/items/mubutyih473hx06juaj7ii87n",
+      "tags": [
+        "技巧"
+      ],
+      "category": "tip",
+      "score": 76,
+      "date": "2026-12-08",
+      "publishedAt": "2026-12-08T12:00:00.000Z",
+      "discoveredAt": "2026-12-08T19:42:14.432Z"
+    },
+    {
+      "id": "cnke140kohg990jnaiicqriyo",
+      "title": "AISI 评测：Kimi K3.1 Pro 攻防能力接近 Claude Mythos 5",
+      "originalTitle": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+      "summary": "英国 AI Security Institute 在三个新增网络靶场评测开源权重模型 Kimi K3.1 Pro，发现其表现与 2026 年 6 月发布的闭源模型 Claude Mythos 5 相当。",
+      "source": "AI HOT · AI 摘要 · 英国 AI Security Institute：Blog（网页）",
+      "url": "https://aihot.news/items/cnke140kohg990jnaiicqriyo",
+      "originalUrl": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+      "aihotUrl": "https://aihot.news/items/cnke140kohg990jnaiicqriyo",
       "tags": [
         "论文"
       ],
       "category": "paper",
       "score": 76,
-      "date": "2026-12-07",
-      "publishedAt": "2026-12-06T16:00:00.000Z",
-      "discoveredAt": "2026-12-07T20:09:05.221Z"
+      "date": "2026-12-08",
+      "publishedAt": "2026-12-07T23:00:00.000Z",
+      "discoveredAt": "2026-12-08T16:05:17.003Z"
     },
     {
-      "id": "xia13y0ms9jadbm3mq2zyy0rp",
-      "title": "OpenRouter 实测对比 DeepSeek V4.1 Flash 与 Claude 5.5 的编码成本与质量",
-      "originalTitle": "DeepSeek vs Claude: Price, Quality and Real Usage Compared",
-      "summary": "OpenRouter 基于 Claude Code 真实会话和一项账本编码任务对比 DeepSeek 与 Claude。10 到 49 轮会话的中位成本为 DeepSeek V4.1 Flash 1017 $0.027、Claude Haiku 5.5 $0.043、Sonnet 5.5 $0.53、Opus 5.5 $1.33；五个模型均通过全部 10 个隐藏测试。",
-      "source": "AI HOT · AI 摘要 · OpenRouter：Announcements（RSS）",
-      "url": "https://aihot.news/items/xia13y0ms9jadbm3mq2zyy0rp",
-      "originalUrl": "https://openrouter.ai/blog/insights/deepseek-vs-claude/",
-      "aihotUrl": "https://aihot.news/items/xia13y0ms9jadbm3mq2zyy0rp",
+      "id": "t5l043l0vfow119a7gmgd4dcs",
+      "title": "Nvidia 与中国监管机构的非公开协议被指帮助中国 AI 实验室追赶",
+      "originalTitle": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+      "summary": "TechCrunch 报道，Nvidia CEO 黄仁勋在国会质询时承认与中国政府存在一份非公开协议，该协议因可能涉及出口管制违规而受到新审视。2019 年 Nvidia 以 69 亿美元收购 Mellanox 时，中国反垄断监管方要求其承诺不将关键技术转移到美国。",
+      "source": "AI HOT · AI 摘要 · TechCrunch：AI（RSS）",
+      "url": "https://aihot.news/items/t5l043l0vfow119a7gmgd4dcs",
+      "originalUrl": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+      "aihotUrl": "https://aihot.news/items/t5l043l0vfow119a7gmgd4dcs",
+      "tags": [
+        "行业"
+      ],
+      "category": "industry",
+      "score": 76,
+      "date": "2026-12-08",
+      "publishedAt": "2026-12-07T21:23:35.000Z",
+      "discoveredAt": "2026-12-07T22:17:32.144Z"
+    },
+    {
+      "id": "dmhlwljx5oikwp2p46y9l0618",
+      "title": "让 AI 优化100倍的妄想 Prompt 与作者的多模型工作流分享",
+      "originalTitle": null,
+      "summary": "作者分享近期流行的 100倍 Prompt，用妄想式目标迫使 Agent 跳出原有架构思考，给出完整提示词模板。",
+      "source": "AI HOT · AI 摘要 · 公众号：数字生命卡兹克",
+      "url": "https://aihot.news/items/dmhlwljx5oikwp2p46y9l0618",
+      "originalUrl": "https://mp.weixin.qq.com/s/1Ba9eTDe6_FeLZMoarSNqQ",
+      "aihotUrl": "https://aihot.news/items/dmhlwljx5oikwp2p46y9l0618",
       "tags": [
         "技巧"
       ],
       "category": "tip",
       "score": 75,
-      "date": "2026-12-07",
-      "publishedAt": "2026-12-07T00:00:00.000Z",
-      "discoveredAt": "2026-12-07T00:29:16.450Z"
+      "date": "2026-12-08",
+      "publishedAt": "2026-12-07T23:56:00.000Z",
+      "discoveredAt": "2026-12-08T00:02:17.695Z"
     },
     {
-      "id": "t8i5y93eswhnsvizx4fpohrm6",
-      "title": "YouTube 宣布不再为纯 AI 生成曲目支付音乐订阅分成",
-      "originalTitle": "YouTube will stop paying royalties for 100% AI-generated work. Interesting development to protect human incomes. I wonder where else this...",
-      "summary": "Mustafa Suleyman 转引 YouTube CEO Neal Mohan 的公告，YouTube 将停止为 100% AI 生成的曲目支付音乐订阅分成，让收益流向真人创作者。同时推出帮助艺人查找并要求下架模仿其嗓音的 AI 歌曲、在推荐中优先真人音乐并减少低质 AI 曲目。",
-      "source": "AI HOT · AI 摘要 · X：Mustafa Suleyman（Microsoft AI CEO） (@mustafasuleyman)",
-      "url": "https://aihot.news/items/t8i5y93eswhnsvizx4fpohrm6",
-      "originalUrl": "https://x.com/mustafasuleyman/status/2129628585657094295",
-      "aihotUrl": "https://aihot.news/items/t8i5y93eswhnsvizx4fpohrm6",
+      "id": "lnyv9zrzkr45ruc04y4c8043i",
+      "title": "研究者用 Claude 在公开望远镜档案中发现新的矮行星候选体",
+      "originalTitle": null,
+      "summary": "作者向 Claude Fable 5.2 提出寻找 Planet 9 的提示词，不到五小时，Claude 自行编写 shift and stack 软件并在 TESS 公开档案中发现一个明亮的新矮行星候选体，估计直径 700–900 公里，约为冥王星的三分之一，排名已知矮行星及候选体第 20 位左右。",
+      "source": "AI HOT · AI 摘要 · Anthropic：Research（发表成果 · 网页）",
+      "url": "https://aihot.news/items/lnyv9zrzkr45ruc04y4c8043i",
+      "originalUrl": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
+      "aihotUrl": "https://aihot.news/items/lnyv9zrzkr45ruc04y4c8043i",
       "tags": [
-        "行业"
+        "论文"
       ],
-      "category": "industry",
-      "score": 73,
-      "date": "2026-12-07",
-      "publishedAt": "2026-12-06T17:26:36.000Z",
-      "discoveredAt": "2026-12-06T17:49:10.813Z"
+      "category": "paper",
+      "score": 75,
+      "date": "2026-12-08",
+      "publishedAt": "2026-12-07T16:00:00.000Z",
+      "discoveredAt": "2026-12-08T19:04:14.183Z"
     },
     {
-      "id": "esdmdcb323qh4itvayb0zzlpp",
-      "title": "Anthropic 员工实测 Claude Code /goal：Stop hook 驱动目标检查直到条件达成",
-      "originalTitle": "Under the hood it's a session-scoped prompt hook on Stop. The checker reads your condition plus the conversation, and every \"not yet\" com...",
-      "summary": "Ado Kukic 演示 Claude Code 的 /goal 底层是会话级 Stop prompt hook，检查器读取目标和对话，每次拒绝继续都附带引导下一轮的理由。",
-      "source": "AI HOT · AI 摘要 · X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)",
-      "url": "https://aihot.news/items/esdmdcb323qh4itvayb0zzlpp",
-      "originalUrl": "https://x.com/adocomplete/status/2129653467438624817",
-      "aihotUrl": "https://aihot.news/items/esdmdcb323qh4itvayb0zzlpp",
+      "id": "xcef4p7sb7sqy4xqf3hxuxyxz",
+      "title": "Gemini API 发布 gemini-nano-banana-3 正式版并宣布 Lyria RealTime 下线",
+      "originalTitle": "December 8, 2026",
+      "summary": "Gemini API 于 12 月 8 日的更新日志宣布 Gemini Nano Banana 3（gemini-nano-banana-3）在付费档正式可用，支持透明 RGBA PNG、3 到 6 层分层、对象分割、密集视觉感知图、2K/4K/8K 上采样、分层 SVG 生成、掩码编辑，以及最高 8K 输出和可配置 thinking。",
+      "source": "AI HOT · AI 摘要 · Gemini API：更新日志（网页）",
+      "url": "https://aihot.news/items/xcef4p7sb7sqy4xqf3hxuxyxz",
+      "originalUrl": "https://ai.google.dev/gemini-api/docs/changelog#12-08-2026",
+      "aihotUrl": "https://aihot.news/items/xcef4p7sb7sqy4xqf3hxuxyxz",
       "tags": [
-        "技巧"
+        "AI 产品"
       ],
-      "category": "tip",
-      "score": 68,
-      "date": "2026-12-07",
-      "publishedAt": "2026-12-06T19:05:28.000Z",
-      "discoveredAt": "2026-12-06T19:22:16.003Z"
+      "category": "ai-products",
+      "score": 71,
+      "date": "2026-12-08",
+      "publishedAt": "2026-12-08T00:00:00.000Z",
+      "discoveredAt": "2026-12-08T16:51:48.026Z"
     },
     {
-      "id": "meyifrvongrxyvq6jmpjyxhtx",
-      "title": "Anthropic 员工讲解 Claude 聊天内交互式可视化的用法",
-      "originalTitle": "These are HTML, made from scratch for your question, so they're interactive and not pulled from a template. Claude decides when one helps...",
-      "summary": "Anthropic 开发者关系的 Ado Kukic 讲解 Claude 在聊天中生成的交互式 HTML 可视化：由 Claude 根据问题从零生成、非模板套用，可点击图内元素触发下一步提示，也可直接要求“画成图”“加个滑块”或上传 CSV 让 Claude 出图。",
-      "source": "AI HOT · AI 摘要 · X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)",
-      "url": "https://aihot.news/items/meyifrvongrxyvq6jmpjyxhtx",
-      "originalUrl": "https://x.com/adocomplete/status/2129687810810724826",
-      "aihotUrl": "https://aihot.news/items/meyifrvongrxyvq6jmpjyxhtx",
+      "id": "z2t73byvtylpl830uom6uk14p",
+      "title": "蚂蚁开源百灵 Ling-3.2-flash 多模态 MoE 模型",
+      "originalTitle": "We're open-sourcing Ling-3.2-flash, a native multimodal MoE with 560B total parameters, 25B active per token, and a 1M-token context window.",
+      "summary": "蚂蚁百灵开源 Ling-3.2-flash，原生多模态 MoE 模型，总参数 560B，每 token 激活 25B，支持 1M token 上下文窗口。该模型在 Artificial Analysis Intelligence Index v5.0.2 得分 33，较 Ling-3.1-flash-1019 的 30 分提升 3 分。",
+      "source": "AI HOT · AI 摘要 · X：蚂蚁百灵 (@AntLingAGI)",
+      "url": "https://aihot.news/items/z2t73byvtylpl830uom6uk14p",
+      "originalUrl": "https://x.com/AntLingAGI/status/2129983905034100982",
+      "aihotUrl": "https://aihot.news/items/z2t73byvtylpl830uom6uk14p",
       "tags": [
-        "技巧"
+        "AI 模型"
       ],
-      "category": "tip",
-      "score": 66,
-      "date": "2026-12-07",
-      "publishedAt": "2026-12-06T21:21:56.000Z",
-      "discoveredAt": "2026-12-06T21:26:12.423Z"
+      "category": "ai-models",
+      "score": 71,
+      "date": "2026-12-08",
+      "publishedAt": "2026-12-07T16:58:30.000Z",
+      "discoveredAt": "2026-12-07T17:33:31.260Z"
     }
   ]
 }
