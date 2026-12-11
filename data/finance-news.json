@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "status": "partial",
-  "updated": "2026-12-05",
-  "generatedAt": "2026-12-06T03:10:58.636Z",
-  "targetDate": "2026-12-05",
+  "updated": "2026-12-10",
+  "generatedAt": "2026-12-11T11:31:47.960Z",
+  "targetDate": "2026-12-10",
   "timezone": "Asia/Shanghai",
   "itemCount": 1,
   "targetItemCount": 10,
@@ -43,26 +43,26 @@
   "disclaimer": "以上内容仅用于金融知识学习，不构成投资建议。重要事实请以原始来源、监管机构或交易所披露为准。",
   "items": [
     {
-      "id": "8e4cd7439f0f9d5185cd",
+      "id": "8818dc49aac4c5c1d62e",
       "category": "policy_regulation",
       "categoryLabel": "政策与监管",
-      "title": "中国人民银行副行长宣昌能出席国际货币基金组织上海中心第二届年度研究会议",
+      "title": "2026年3季度末金融业机构总资产567.2万亿元",
       "summary": null,
       "source": "中国人民银行",
       "sources": [
         {
           "name": "中国人民银行",
-          "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026120515584864543/index.html",
+          "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026121015005859742/index.html",
           "urlType": "article"
         }
       ],
-      "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026120515584864543/index.html",
+      "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026121015005859742/index.html",
       "urlType": "article",
-      "publishedAt": "2026-12-05T07:58:48.000Z",
-      "date": "2026-12-05",
+      "publishedAt": "2026-12-10T07:00:58.000Z",
+      "date": "2026-12-10",
       "verification": "official",
       "whySelected": "来自官方机构、监管部门或交易所公开信息",
-      "score": 52
+      "score": 47
     }
   ]
 }
