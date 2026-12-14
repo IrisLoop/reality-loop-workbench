@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-12",
-  "generatedAt": "2026-12-13T09:37:05.492Z",
-  "targetDate": "2026-12-12",
+  "updated": "2026-12-13",
+  "generatedAt": "2026-12-14T09:57:38.520Z",
+  "targetDate": "2026-12-13",
   "timezone": "Asia/Shanghai",
-  "itemCount": 10,
+  "itemCount": 6,
   "source": {
     "name": "AI HOT",
     "url": "https://aihot.virxact.com/agent",
@@ -14,184 +14,112 @@
   "disclaimer": "标题与摘要来自 AI HOT 聚合与 AI 处理。重要事实请以原始来源为准。",
   "items": [
     {
-      "id": "zvkv52vzc923gbdhfjmmabp83",
-      "title": "OpenAI 发布 GPT-6.3 Astra：单任务成本大幅降低，新增 24 小时持久推理与原生音视频",
-      "originalTitle": null,
-      "summary": "OpenAI 在成立 11 周年当天发布旗舰模型 GPT-6.3 Astra，定位为编码、专业工作和设计模型，面向 Plus、Pro、Business、Enterprise、Edu 及 API 开放。官方称其单任务成本显著低于前代，API 定价与 6.2 持平但速度提升约 25%，并新增最长 24 小时的持久推理模式以及原生音频、视频理解能力。第三方评测显示其在多项基准上接近或领先同期前沿模型，同时在成本效率、3D 渲染与设计任务上获得较多正面反馈。",
-      "source": "AI HOT · AI 摘要 · Latent Space（RSS）",
-      "url": "https://aihot.news/items/zvkv52vzc923gbdhfjmmabp83",
-      "originalUrl": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
-      "aihotUrl": "https://aihot.news/items/zvkv52vzc923gbdhfjmmabp83",
+      "id": "qmkkrlr6gnhhqguil1f68dxbd",
+      "title": "OpenAI 发布 GPT-6.3 Astra：Terminal-Bench 4.1 得 67.3%，价格不变",
+      "originalTitle": "OpenAI Releases GPT-6.3 Astra: 67.3% on Terminal-Bench 4.1 at Same Price",
+      "summary": "OpenAI 发布旗舰模型 GPT-6.3 Astra，接替 GPT-6.2 Astra，API 价格不变（$8/$40 每 1M tokens），上下文窗口 1,050,000 tokens。",
+      "source": "AI HOT · AI 摘要 · MarkTechPost（RSS）",
+      "url": "https://aihot.news/items/qmkkrlr6gnhhqguil1f68dxbd",
+      "originalUrl": "https://www.marktechpost.com/2026/12/12/openai-gpt-6-3-astra-release/",
+      "aihotUrl": "https://aihot.news/items/qmkkrlr6gnhhqguil1f68dxbd",
       "tags": [
         "AI 模型"
       ],
       "category": "ai-models",
-      "score": 89,
-      "date": "2026-12-12",
-      "publishedAt": "2026-12-12T04:30:34.000Z",
-      "discoveredAt": "2026-12-12T04:58:13.851Z"
+      "score": 84,
+      "date": "2026-12-13",
+      "publishedAt": "2026-12-13T03:17:46.000Z",
+      "discoveredAt": "2026-12-13T03:28:12.219Z"
     },
     {
-      "id": "mz54uur4c8h4i2f5qi6j6zn5d",
-      "title": "OpenAI 发布旗舰模型 GPT-6.3 Astra",
-      "originalTitle": "Introducing GPT‑6.3 Astra",
-      "summary": "OpenAI 发布新旗舰模型 GPT-6.3 Astra，面向编码、视觉设计、专业工程等工作，在 Terminal-Bench 4.1 上得分高于 Gemini 4 Neon 和 Claude Fable 5.2，且每任务成本约为 Fable 的十分之一。",
-      "source": "AI HOT · AI 摘要 · OpenAI 官网动态",
-      "url": "https://aihot.news/items/mz54uur4c8h4i2f5qi6j6zn5d",
-      "originalUrl": "https://openai.com/index/introducing-gpt-6-3-astra/",
-      "aihotUrl": "https://aihot.news/items/mz54uur4c8h4i2f5qi6j6zn5d",
-      "tags": [
-        "AI 模型"
-      ],
-      "category": "ai-models",
-      "score": 86,
-      "date": "2026-12-12",
-      "publishedAt": "2026-12-11T19:00:00.000Z",
-      "discoveredAt": "2026-12-11T19:27:16.589Z"
-    },
-    {
-      "id": "poebb6bm0hcue3hgggn2th2b8",
-      "title": "OpenAI 高管演示 GPT-6.3 Astra 可按时间要求调整回答节奏",
-      "originalTitle": "OpenAI 核心产品与平台负责人：GPT-6.3 Astra 能够根据时间要求调整回答",
-      "summary": "OpenAI 核心产品与平台负责人 Thibault Sottiaux 表示，GPT-6.3 Astra 能较好响应用户的时间限制，可用“两分钟内要答案”或“可花 20 分钟、更看重质量”等指令调整响应节奏和输出质量。",
-      "source": "AI HOT · AI 摘要 · IT之家·人工智能",
-      "url": "https://aihot.news/items/poebb6bm0hcue3hgggn2th2b8",
-      "originalUrl": "https://www.ithome.com/1/040/972.htm",
-      "aihotUrl": "https://aihot.news/items/poebb6bm0hcue3hgggn2th2b8",
-      "tags": [
-        "AI 模型"
-      ],
-      "category": "ai-models",
-      "score": 85,
-      "date": "2026-12-12",
-      "publishedAt": "2026-12-12T08:32:33.190Z",
-      "discoveredAt": "2026-12-12T08:43:02.564Z"
-    },
-    {
-      "id": "u3g3yav6gde0byfmzgm3dek7h",
-      "title": "OpenAI 开始向多档用户推送 GPT-6.3 Astra",
-      "originalTitle": "GPT-6.3 Astra starts rolling out today in ChatGPT Work and Codex to Plus, Pro, Business, Enterprise, and Edu users.",
-      "summary": "OpenAI 宣布 GPT-6.3 Astra 今日开始在 ChatGPT Work 和 Codex 中向 Plus、Pro、Business、Enterprise 和 Edu 用户推送。API 中的 gpt-6.3-astra 是其迄今最快的前沿模型，定价与 GPT-6.2 Astra 相同。",
-      "source": "AI HOT · AI 摘要 · X：OpenAI (@OpenAI)",
-      "url": "https://aihot.news/items/u3g3yav6gde0byfmzgm3dek7h",
-      "originalUrl": "https://x.com/OpenAI/status/2131479599213351401",
-      "aihotUrl": "https://aihot.news/items/u3g3yav6gde0byfmzgm3dek7h",
-      "tags": [
-        "AI 模型"
-      ],
-      "category": "ai-models",
-      "score": 85,
-      "date": "2026-12-12",
-      "publishedAt": "2026-12-11T20:01:52.000Z",
-      "discoveredAt": "2026-12-11T20:15:02.934Z"
-    },
-    {
-      "id": "osf1vxi7amwf5gh5h9njgwk2p",
-      "title": "GPT-6.3 Astra 上架 Arena，Agent Arena 测试与评分即将推出",
-      "originalTitle": "GPT-6.3 Astra by @OpenAI is now in the Arena. Head to Agent Arena to test it out, scores coming soon!",
-      "summary": "Arena 宣布 OpenAI 的 GPT-6.3 Astra 已进入 Arena，用户可前往 Agent Arena 实测，分数稍后公布。Agent Arena 通过全球用户数百万个真实长程智能体任务评测模型，模型可调用网页搜索、文件系统和终端工具，排行榜用因果追踪方法按结果相对平均模型衡量表现。",
+      "id": "ds20e77g90x1qy6extieyq8ek",
+      "title": "https://x.com/OpenAI/status/2131466959531442389?a=YeSr2t86SCoYYs1Q-3M&s=20",
+      "originalTitle": "https://x.com/OpenAI/status/2131466959531442389?a=YeSr2t86SCoYYs1Q-3M&s=20",
+      "summary": "https://x.com/OpenAI/status/2131466959531442389?a=YeSr2t86SCoYYs1Q-3M&s=20",
       "source": "AI HOT · AI 摘要 · X：Arena (@arena)",
-      "url": "https://aihot.news/items/osf1vxi7amwf5gh5h9njgwk2p",
-      "originalUrl": "https://x.com/arena/status/2131467704590856192",
-      "aihotUrl": "https://aihot.news/items/osf1vxi7amwf5gh5h9njgwk2p",
+      "url": "https://aihot.news/items/ds20e77g90x1qy6extieyq8ek",
+      "originalUrl": "https://x.com/arena/status/2131844174781845787",
+      "aihotUrl": "https://aihot.news/items/ds20e77g90x1qy6extieyq8ek",
       "tags": [
         "AI 模型"
       ],
       "category": "ai-models",
-      "score": 83,
-      "date": "2026-12-12",
-      "publishedAt": "2026-12-11T19:14:36.000Z",
-      "discoveredAt": "2026-12-11T19:22:02.270Z"
-    },
-    {
-      "id": "l838nwkh4c0nd0x9o15ws8vl4",
-      "title": "作者为 GPT-6.3 Astra 持久模式手搓自我打分提示语",
-      "originalTitle": "也给GPT-6.3 Astra Persistent Mode（持久模式）手搓了一个新的提示语，主要是要加一个执行过程中自我打分和自我修正的逻辑，还加上了一些土豆姐的逻辑。",
-      "summary": "作者为 GPT-6.3 Astra Persistent Mode（持久模式）编写了一个新提示语，加入执行过程中自我打分和自我修正的逻辑。提示词要求模型开工前复述理解并确认红线、及格线和止损线，之后进入自我打回循环，逐项核查未通过就改到通过，最终按成品、自检证据和待人工复核事项三部分交卷。",
-      "source": "AI HOT · AI 摘要 · X：卡尔的 AI 沃茨 (@aiwarts)",
-      "url": "https://aihot.news/items/l838nwkh4c0nd0x9o15ws8vl4",
-      "originalUrl": "https://x.com/aiwarts/status/2131591452425912595",
-      "aihotUrl": "https://aihot.news/items/l838nwkh4c0nd0x9o15ws8vl4",
-      "tags": [
-        "技巧"
-      ],
-      "category": "tip",
       "score": 79,
-      "date": "2026-12-12",
-      "publishedAt": "2026-12-12T03:26:19.000Z",
-      "discoveredAt": "2026-12-12T03:27:07.201Z"
+      "date": "2026-12-13",
+      "publishedAt": "2026-12-12T20:10:33.000Z",
+      "discoveredAt": "2026-12-12T20:32:01.954Z"
     },
     {
-      "id": "mdvu0f37yjnrmatvgw0buifrm",
-      "title": "OpenAI 发布 GPT-6.3 Astra，OpenClaw 已可试用",
-      "originalTitle": "It's so good, even @theo likes it! 😂",
-      "summary": "OpenAI 发布 GPT-6.3 Astra，称其在编码、视觉设计和专业工作上设定前沿，还能端到端构建包括视频在内的作品。Plus、Pro 和 Business 用户在同一套餐下可用量较 GPT-6.2 Astra 增加 3 倍。OpenClaw 转发了该公告并称用户现可在 OpenClaw 中试用 GPT-6.3 Astra。",
-      "source": "AI HOT · AI 摘要 · X：OpenClaw (@openclaw)",
-      "url": "https://aihot.news/items/mdvu0f37yjnrmatvgw0buifrm",
-      "originalUrl": "https://x.com/openclaw/status/2131479848019530056",
-      "aihotUrl": "https://aihot.news/items/mdvu0f37yjnrmatvgw0buifrm",
-      "tags": [
-        "AI 产品"
-      ],
-      "category": "ai-products",
-      "score": 79,
-      "date": "2026-12-12",
-      "publishedAt": "2026-12-11T20:02:51.000Z",
-      "discoveredAt": "2026-12-11T20:15:03.037Z"
-    },
-    {
-      "id": "ta7rvstzvsicvx64u69gu3054",
-      "title": "OpenAI 发布 GPT-6.3 Astra，实测原生音视频感知与24小时持续模式",
-      "originalTitle": "实测GPT-6.3 Astra，抱歉，这次我真的眩晕瘫坐了...",
-      "summary": "OpenAI 发布 GPT-6.3 Astra，已在 ChatGPT、Codex 和 API 全面推送，上下文窗口105万 Token，价格不变，订阅可用量提升至上一代3倍，生成速度提升25%。",
-      "source": "AI HOT · AI 摘要 · 公众号：数字生命卡兹克",
-      "url": "https://aihot.news/items/ta7rvstzvsicvx64u69gu3054",
-      "originalUrl": "https://mp.weixin.qq.com/s/hyMTfYGVwqakF9zPK97Prg",
-      "aihotUrl": "https://aihot.news/items/ta7rvstzvsicvx64u69gu3054",
+      "id": "z07oejd83rtsyq20gvv6cen7c",
+      "title": "GPT-6.3 Astra 登顶 Agent Arena Index 第 2 名，$200 订阅可用任务量升至 2,650 个",
+      "originalTitle": "GPT-6.3 Astra puts @OpenAI firmly on the Pareto frontier for performance vs. tasks per $200 monthly subscription plan. To take it a step ...",
+      "summary": "Arena 发布 Agent Arena Index 数据，GPT-6.3 Astra (Max) 排名第 2（前代 6.2 为第 13），使 OpenAI 成为仅次于 Anthropic 的第 2 名实验室。",
+      "source": "AI HOT · AI 摘要 · X：Arena (@arena)",
+      "url": "https://aihot.news/items/z07oejd83rtsyq20gvv6cen7c",
+      "originalUrl": "https://x.com/arena/status/2131883829619290542",
+      "aihotUrl": "https://aihot.news/items/z07oejd83rtsyq20gvv6cen7c",
       "tags": [
         "AI 模型"
       ],
       "category": "ai-models",
-      "score": 78,
-      "date": "2026-12-12",
-      "publishedAt": "2026-12-12T00:02:00.000Z",
-      "discoveredAt": "2026-12-12T00:11:18.892Z"
+      "score": 77,
+      "date": "2026-12-13",
+      "publishedAt": "2026-12-12T22:48:08.000Z",
+      "discoveredAt": "2026-12-12T23:07:24.551Z"
     },
     {
-      "id": "s3crmz1h2bqzw4d6nhhozwn8b",
-      "title": "OpenAI 11 月几乎全部季度目标未达成，仍瞄准 2027 上半年 IPO",
-      "originalTitle": "OpenAI reportedly misses nearly all November targets while still eyeing a 2027 IPO",
-      "summary": "据《华尔街日报》数据，OpenAI 11 月几乎全部季度目标未达成，企业业务缺口达 42%，总营收环比仅增长 3%。",
+      "id": "ad7qr5798pxasn5gcbisi2a6z",
+      "title": "OpenAI 11月营收目标大面积未达成，增长明显放缓",
+      "originalTitle": "OpenAI reportedly sees major revenue slowdown",
+      "summary": "据《华尔街日报》报道，OpenAI 11月多数营收目标未达成，企业产品销售额差 42%，企业客户销售环比仅增 1%，消费者业务增 6%，年化营收约 500 亿美元。放缓可能原因是年内降价和 GPT 6.2 反响平平，公司希望刚发布的 6.3 Astra 能扭转局面。",
+      "source": "AI HOT · AI 摘要 · TechCrunch：AI（RSS）",
+      "url": "https://aihot.news/items/ad7qr5798pxasn5gcbisi2a6z",
+      "originalUrl": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "aihotUrl": "https://aihot.news/items/ad7qr5798pxasn5gcbisi2a6z",
+      "tags": [
+        "行业"
+      ],
+      "category": "industry",
+      "score": 77,
+      "date": "2026-12-13",
+      "publishedAt": "2026-12-12T17:27:55.000Z",
+      "discoveredAt": "2026-12-12T18:18:01.661Z"
+    },
+    {
+      "id": "x0elp4jpmq1w5lgk4dchajgeh",
+      "title": "数学教授评 OpenAI 扩展黎曼猜想证明：像超人类 AI 营造的迷幻梦境",
+      "originalTitle": "Math professor calls OpenAI's new extended Riemann hypothesis proof \"a psychedelic dream conjured up by a superhuman AI\"",
+      "summary": "OpenAI 发布 12 篇数学论文，其中约 150 页的扩展黎曼猜想证明被数学教授 Abhishek Saha 评价为依赖 AI 生成的另两篇论文、不同于人类数论传统的全新理论。",
       "source": "AI HOT · AI 摘要 · The Decoder：AI News（RSS）",
-      "url": "https://aihot.news/items/s3crmz1h2bqzw4d6nhhozwn8b",
-      "originalUrl": "https://the-decoder.com/openai-reportedly-misses-nearly-all-november-targets-while-still-eyeing-a-2027-ipo/",
-      "aihotUrl": "https://aihot.news/items/s3crmz1h2bqzw4d6nhhozwn8b",
+      "url": "https://aihot.news/items/x0elp4jpmq1w5lgk4dchajgeh",
+      "originalUrl": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/",
+      "aihotUrl": "https://aihot.news/items/x0elp4jpmq1w5lgk4dchajgeh",
       "tags": [
         "行业"
       ],
       "category": "industry",
       "score": 76,
-      "date": "2026-12-12",
-      "publishedAt": "2026-12-12T11:01:38.000Z",
-      "discoveredAt": "2026-12-12T11:30:12.726Z"
+      "date": "2026-12-13",
+      "publishedAt": "2026-12-13T11:22:52.000Z",
+      "discoveredAt": "2026-12-13T12:03:13.383Z"
     },
     {
-      "id": "r7fvv9qzg0g94mzh7n2cxmmjx",
-      "title": "GPT-6.3 Astra 上线 OpenRouter，速度较 GPT-6.2 提升 25%",
-      "originalTitle": "GPT-6.3 Astra from @OpenAI is live on OpenRouter, with standard and fast modes served 25% faster than GPT-6.2 Astra.",
-      "summary": "OpenRouter 宣布 OpenAI 的 GPT-6.3 Astra 上线，standard 和 fast 两种模式的服务速度比 GPT-6.2 Astra 快 25%。OpenAI 报告该模型 Terminal-Bench 4.1 得分 67.3%，高于 Gemini 4 Neon 和 Claude Fable 5.2，并在 Vals Code Migration 上取得 89.6% 的新高。",
-      "source": "AI HOT · AI 摘要 · X：OpenRouter (@OpenRouter)",
-      "url": "https://aihot.news/items/r7fvv9qzg0g94mzh7n2cxmmjx",
-      "originalUrl": "https://x.com/OpenRouter/status/2131468787677598086",
-      "aihotUrl": "https://aihot.news/items/r7fvv9qzg0g94mzh7n2cxmmjx",
+      "id": "rzr09pozfe2kkttrojcrtdb2s",
+      "title": "Anthropic 的 Ado Kukic 演示 Claude Code 新增 Learn by Doing 输出风格",
+      "originalTitle": "You get a \"Learn by Doing\" note with Context, Your Task and Guidance. Claude stops. You write the lines, say you are done, and it replies...",
+      "summary": "Anthropic 开发者关系的 Ado Kukic 演示 Claude Code 的 Learn by Doing 输出风格：Claude 给出含 Context、Your Task 和 Guidance 的提示后暂停，等你写完代码并确认，它会先点评一条见解再继续。开启方式为在 v2.1.269 及以上版本运行 /output-style learning。",
+      "source": "AI HOT · AI 摘要 · X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)",
+      "url": "https://aihot.news/items/rzr09pozfe2kkttrojcrtdb2s",
+      "originalUrl": "https://x.com/adocomplete/status/2131826423690109002",
+      "aihotUrl": "https://aihot.news/items/rzr09pozfe2kkttrojcrtdb2s",
       "tags": [
         "AI 产品"
       ],
       "category": "ai-products",
-      "score": 72,
-      "date": "2026-12-12",
-      "publishedAt": "2026-12-11T19:18:54.000Z",
-      "discoveredAt": "2026-12-11T19:44:06.717Z"
+      "score": 67,
+      "date": "2026-12-13",
+      "publishedAt": "2026-12-12T19:00:01.000Z",
+      "discoveredAt": "2026-12-12T19:27:03.535Z"
     }
   ]
 }
