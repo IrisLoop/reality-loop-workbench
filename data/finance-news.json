@@ -1,23 +1,23 @@
 {
   "schemaVersion": 1,
   "status": "partial",
-  "updated": "2026-12-11",
-  "generatedAt": "2026-12-12T11:49:10.398Z",
-  "targetDate": "2026-12-11",
+  "updated": "2026-12-14",
+  "generatedAt": "2026-12-15T16:00:31.634Z",
+  "targetDate": "2026-12-14",
   "timezone": "Asia/Shanghai",
-  "itemCount": 3,
+  "itemCount": 1,
   "targetItemCount": 10,
   "sourceHealth": [
     {
       "name": "中国证监会",
-      "status": "ok",
+      "status": "failed",
       "itemCount": 0,
-      "message": "目标日期没有符合金融筛选条件的条目"
+      "message": "fetch failed"
     },
     {
       "name": "中国人民银行",
       "status": "ok",
-      "itemCount": 3,
+      "itemCount": 1,
       "message": ""
     },
     {
@@ -43,67 +43,23 @@
   "disclaimer": "以上内容仅用于金融知识学习，不构成投资建议。重要事实请以原始来源、监管机构或交易所披露为准。",
   "items": [
     {
-      "id": "75f3a7825dfe5238e0c1",
+      "id": "7210fb4fc2e285409182",
       "category": "policy_regulation",
       "categoryLabel": "政策与监管",
-      "title": "中国人民银行公告﹝2026﹞第31号",
+      "title": "2026年11月金融统计数据报告",
       "summary": null,
       "source": "中国人民银行",
       "sources": [
         {
           "name": "中国人民银行",
-          "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026121114325423163/index.html",
+          "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026121415432414320/index.html",
           "urlType": "article"
         }
       ],
-      "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026121114325423163/index.html",
+      "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026121415432414320/index.html",
       "urlType": "article",
-      "publishedAt": "2026-12-11T06:32:54.000Z",
-      "date": "2026-12-11",
-      "verification": "official",
-      "whySelected": "来自官方机构、监管部门或交易所公开信息",
-      "score": 52
-    },
-    {
-      "id": "12c075f96f8cb438aa4e",
-      "category": "policy_regulation",
-      "categoryLabel": "政策与监管",
-      "title": "中国人民银行 澳门金融管理局联合公告",
-      "summary": null,
-      "source": "中国人民银行",
-      "sources": [
-        {
-          "name": "中国人民银行",
-          "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026121114252827807/index.html",
-          "urlType": "article"
-        }
-      ],
-      "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026121114252827807/index.html",
-      "urlType": "article",
-      "publishedAt": "2026-12-11T06:25:28.000Z",
-      "date": "2026-12-11",
-      "verification": "official",
-      "whySelected": "来自官方机构、监管部门或交易所公开信息",
-      "score": 52
-    },
-    {
-      "id": "25853bae13ae82d26850",
-      "category": "policy_regulation",
-      "categoryLabel": "政策与监管",
-      "title": "我国牵头制定的全球首个法定数字货币ISO国际标准发布",
-      "summary": null,
-      "source": "中国人民银行",
-      "sources": [
-        {
-          "name": "中国人民银行",
-          "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026121114240587965/index.html",
-          "urlType": "article"
-        }
-      ],
-      "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026121114240587965/index.html",
-      "urlType": "article",
-      "publishedAt": "2026-12-11T06:24:05.000Z",
-      "date": "2026-12-11",
+      "publishedAt": "2026-12-14T07:43:24.000Z",
+      "date": "2026-12-14",
       "verification": "official",
       "whySelected": "来自官方机构、监管部门或交易所公开信息",
       "score": 47

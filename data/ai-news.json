@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-13",
-  "generatedAt": "2026-12-14T09:57:38.520Z",
-  "targetDate": "2026-12-13",
+  "updated": "2026-12-14",
+  "generatedAt": "2026-12-15T15:59:54.065Z",
+  "targetDate": "2026-12-14",
   "timezone": "Asia/Shanghai",
-  "itemCount": 6,
+  "itemCount": 10,
   "source": {
     "name": "AI HOT",
     "url": "https://aihot.virxact.com/agent",
@@ -14,112 +14,184 @@
   "disclaimer": "标题与摘要来自 AI HOT 聚合与 AI 处理。重要事实请以原始来源为准。",
   "items": [
     {
-      "id": "qmkkrlr6gnhhqguil1f68dxbd",
-      "title": "OpenAI 发布 GPT-6.3 Astra：Terminal-Bench 4.1 得 67.3%，价格不变",
-      "originalTitle": "OpenAI Releases GPT-6.3 Astra: 67.3% on Terminal-Bench 4.1 at Same Price",
-      "summary": "OpenAI 发布旗舰模型 GPT-6.3 Astra，接替 GPT-6.2 Astra，API 价格不变（$8/$40 每 1M tokens），上下文窗口 1,050,000 tokens。",
-      "source": "AI HOT · AI 摘要 · MarkTechPost（RSS）",
-      "url": "https://aihot.news/items/qmkkrlr6gnhhqguil1f68dxbd",
-      "originalUrl": "https://www.marktechpost.com/2026/12/12/openai-gpt-6-3-astra-release/",
-      "aihotUrl": "https://aihot.news/items/qmkkrlr6gnhhqguil1f68dxbd",
-      "tags": [
-        "AI 模型"
-      ],
-      "category": "ai-models",
-      "score": 84,
-      "date": "2026-12-13",
-      "publishedAt": "2026-12-13T03:17:46.000Z",
-      "discoveredAt": "2026-12-13T03:28:12.219Z"
-    },
-    {
-      "id": "ds20e77g90x1qy6extieyq8ek",
-      "title": "https://x.com/OpenAI/status/2131466959531442389?a=YeSr2t86SCoYYs1Q-3M&s=20",
-      "originalTitle": "https://x.com/OpenAI/status/2131466959531442389?a=YeSr2t86SCoYYs1Q-3M&s=20",
-      "summary": "https://x.com/OpenAI/status/2131466959531442389?a=YeSr2t86SCoYYs1Q-3M&s=20",
-      "source": "AI HOT · AI 摘要 · X：Arena (@arena)",
-      "url": "https://aihot.news/items/ds20e77g90x1qy6extieyq8ek",
-      "originalUrl": "https://x.com/arena/status/2131844174781845787",
-      "aihotUrl": "https://aihot.news/items/ds20e77g90x1qy6extieyq8ek",
-      "tags": [
-        "AI 模型"
-      ],
-      "category": "ai-models",
-      "score": 79,
-      "date": "2026-12-13",
-      "publishedAt": "2026-12-12T20:10:33.000Z",
-      "discoveredAt": "2026-12-12T20:32:01.954Z"
-    },
-    {
-      "id": "z07oejd83rtsyq20gvv6cen7c",
-      "title": "GPT-6.3 Astra 登顶 Agent Arena Index 第 2 名，$200 订阅可用任务量升至 2,650 个",
-      "originalTitle": "GPT-6.3 Astra puts @OpenAI firmly on the Pareto frontier for performance vs. tasks per $200 monthly subscription plan. To take it a step ...",
-      "summary": "Arena 发布 Agent Arena Index 数据，GPT-6.3 Astra (Max) 排名第 2（前代 6.2 为第 13），使 OpenAI 成为仅次于 Anthropic 的第 2 名实验室。",
-      "source": "AI HOT · AI 摘要 · X：Arena (@arena)",
-      "url": "https://aihot.news/items/z07oejd83rtsyq20gvv6cen7c",
-      "originalUrl": "https://x.com/arena/status/2131883829619290542",
-      "aihotUrl": "https://aihot.news/items/z07oejd83rtsyq20gvv6cen7c",
-      "tags": [
-        "AI 模型"
-      ],
-      "category": "ai-models",
-      "score": 77,
-      "date": "2026-12-13",
-      "publishedAt": "2026-12-12T22:48:08.000Z",
-      "discoveredAt": "2026-12-12T23:07:24.551Z"
-    },
-    {
-      "id": "ad7qr5798pxasn5gcbisi2a6z",
-      "title": "OpenAI 11月营收目标大面积未达成，增长明显放缓",
-      "originalTitle": "OpenAI reportedly sees major revenue slowdown",
-      "summary": "据《华尔街日报》报道，OpenAI 11月多数营收目标未达成，企业产品销售额差 42%，企业客户销售环比仅增 1%，消费者业务增 6%，年化营收约 500 亿美元。放缓可能原因是年内降价和 GPT 6.2 反响平平，公司希望刚发布的 6.3 Astra 能扭转局面。",
-      "source": "AI HOT · AI 摘要 · TechCrunch：AI（RSS）",
-      "url": "https://aihot.news/items/ad7qr5798pxasn5gcbisi2a6z",
-      "originalUrl": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
-      "aihotUrl": "https://aihot.news/items/ad7qr5798pxasn5gcbisi2a6z",
+      "id": "pxpttlfermmst3y8p0twysdi8",
+      "title": "解封文件披露 Meta 曾计划购买并销毁数百万本书用于 AI 训练",
+      "originalTitle": "This Is How Meta Planned to Buy and Destroy Millions of Books to Train AI",
+      "summary": "newly unsealed 法庭文件显示，Meta 在 Anthropic 版权案判决认定盗版书籍训练可能违法、但购买扫描合法后，从 torrented 书籍转向购书扫描。",
+      "source": "AI HOT · AI 摘要 · 404 Media（RSS）",
+      "url": "https://aihot.news/items/pxpttlfermmst3y8p0twysdi8",
+      "originalUrl": "https://www.404media.co/this-is-how-meta-planned-to-buy-and-destroy-millions-of-books-to-train-ai/",
+      "aihotUrl": "https://aihot.news/items/pxpttlfermmst3y8p0twysdi8",
       "tags": [
         "行业"
       ],
       "category": "industry",
-      "score": 77,
-      "date": "2026-12-13",
-      "publishedAt": "2026-12-12T17:27:55.000Z",
-      "discoveredAt": "2026-12-12T18:18:01.661Z"
+      "score": 90,
+      "date": "2026-12-14",
+      "publishedAt": "2026-12-14T15:51:10.000Z",
+      "discoveredAt": "2026-12-14T16:18:11.814Z"
     },
     {
-      "id": "x0elp4jpmq1w5lgk4dchajgeh",
-      "title": "数学教授评 OpenAI 扩展黎曼猜想证明：像超人类 AI 营造的迷幻梦境",
-      "originalTitle": "Math professor calls OpenAI's new extended Riemann hypothesis proof \"a psychedelic dream conjured up by a superhuman AI\"",
-      "summary": "OpenAI 发布 12 篇数学论文，其中约 150 页的扩展黎曼猜想证明被数学教授 Abhishek Saha 评价为依赖 AI 生成的另两篇论文、不同于人类数论传统的全新理论。",
-      "source": "AI HOT · AI 摘要 · The Decoder：AI News（RSS）",
-      "url": "https://aihot.news/items/x0elp4jpmq1w5lgk4dchajgeh",
-      "originalUrl": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/",
-      "aihotUrl": "https://aihot.news/items/x0elp4jpmq1w5lgk4dchajgeh",
+      "id": "oa9pxaczgofbue8lw0a2xropy",
+      "title": "Apple 27.3 软件更新带来 Siri AI 10 项实用技巧，新增四种语言支持",
+      "originalTitle": "10 things to try with Siri AI",
+      "summary": "Apple 发布 27.3 软件更新，Siri AI 新增邮件批量整理（单次最多 1000 封）、照片整理、日历冲突改期、Safari 标签页管理与网页内容问答、健康数据查询、语音留言问答、历史对话回溯、Mac 桌面清理、iPad 相机批量添加日历事件和 Apple Pencil 圈选 Visual Intelligence 等 10 项用法。",
+      "source": "AI HOT · AI 摘要 · Apple：Newsroom（RSS）",
+      "url": "https://aihot.news/items/oa9pxaczgofbue8lw0a2xropy",
+      "originalUrl": "https://www.apple.com/newsroom/2026/12/things-to-try-with-siri-ai/",
+      "aihotUrl": "https://aihot.news/items/oa9pxaczgofbue8lw0a2xropy",
+      "tags": [
+        "技巧"
+      ],
+      "category": "tip",
+      "score": 83,
+      "date": "2026-12-14",
+      "publishedAt": "2026-12-13T16:00:00.000Z",
+      "discoveredAt": "2026-12-14T18:23:06.484Z"
+    },
+    {
+      "id": "o0itqrdje1lwwdp6gwlrs6g8h",
+      "title": "Checkpoint Forensics 更新：估算中国运营方可获取约 12.6 万块 Blackwell GPU",
+      "originalTitle": "quite a very deep analysis here.",
+      "summary": "Rohan Paul 转发 @willdepue 的 Checkpoint Forensics 更新，新增两家中国 AI 实验室至六家，并给出中国境内存在 Blackwell 集群的直接证据。估算中国运营方可访问约 12.6 万块数据中心版 Blackwell GPU（B200、B300、GB200、GB300），其中约 2.7 万至 4 万块在中国境内，其余约 8.5 万块位于亚洲离岸集群；16 个带指纹的开源模型训练案例如共享 GPU 池约需 1.1 万块，独立池中位数为 19,576 块。分析还发现伪装硬件、仓促清理的仓库及潜在网络瓶颈的迹象。",
+      "source": "AI HOT · AI 摘要 · X：Rohan Paul (@rohanpaul_ai)",
+      "url": "https://aihot.news/items/o0itqrdje1lwwdp6gwlrs6g8h",
+      "originalUrl": "https://x.com/rohanpaul_ai/status/2132268402618343702",
+      "aihotUrl": "https://aihot.news/items/o0itqrdje1lwwdp6gwlrs6g8h",
+      "tags": [
+        "行业"
+      ],
+      "category": "industry",
+      "score": 78,
+      "date": "2026-12-14",
+      "publishedAt": "2026-12-14T00:16:17.000Z",
+      "discoveredAt": "2026-12-14T00:23:02.324Z"
+    },
+    {
+      "id": "axtwk4i55x4q5jsfvja94p2bp",
+      "title": "破产公司员工数据成 AI 训练资产，CAIDP 敦促 FTC 介入调查",
+      "originalTitle": "AI vultures devour remains of bankrupt companies and feast on employee data",
+      "summary": "Spirit Airlines 破产时，Google 以 1000 万美元购入其 8 万个邮箱账号、1 亿封邮件和 5 亿条 Teams 消息等企业数据用于训练 AI 模型，法院在引入 Tonic.ai 做去标识化处理后于 11 月批准交易。",
+      "source": "AI HOT · AI 摘要 · Ars Technica：AI（RSS）",
+      "url": "https://aihot.news/items/axtwk4i55x4q5jsfvja94p2bp",
+      "originalUrl": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/",
+      "aihotUrl": "https://aihot.news/items/axtwk4i55x4q5jsfvja94p2bp",
       "tags": [
         "行业"
       ],
       "category": "industry",
       "score": 76,
-      "date": "2026-12-13",
-      "publishedAt": "2026-12-13T11:22:52.000Z",
-      "discoveredAt": "2026-12-13T12:03:13.383Z"
+      "date": "2026-12-14",
+      "publishedAt": "2026-12-14T12:00:59.000Z",
+      "discoveredAt": "2026-12-14T12:38:19.534Z"
     },
     {
-      "id": "rzr09pozfe2kkttrojcrtdb2s",
-      "title": "Anthropic 的 Ado Kukic 演示 Claude Code 新增 Learn by Doing 输出风格",
-      "originalTitle": "You get a \"Learn by Doing\" note with Context, Your Task and Guidance. Claude stops. You write the lines, say you are done, and it replies...",
-      "summary": "Anthropic 开发者关系的 Ado Kukic 演示 Claude Code 的 Learn by Doing 输出风格：Claude 给出含 Context、Your Task 和 Guidance 的提示后暂停，等你写完代码并确认，它会先点评一条见解再继续。开启方式为在 v2.1.269 及以上版本运行 /output-style learning。",
+      "id": "smjrtakw0zn4pt8hbr0w6t9m7",
+      "title": "Modal 发布 Windows Sandboxes 公测",
+      "originalTitle": "Windows Sandboxes: a window into the software that powers the world",
+      "summary": "Modal 推出 Windows Sandboxes 公测，提供带完整许可的 Windows Server 2025 隔离 microVM，沿用 Linux Sandbox 的同一套 API。",
+      "source": "AI HOT · AI 摘要 · Modal 官方工程博客（RSS）",
+      "url": "https://aihot.news/items/smjrtakw0zn4pt8hbr0w6t9m7",
+      "originalUrl": "https://modal.com/blog/windows-sandboxes-available-beta",
+      "aihotUrl": "https://aihot.news/items/smjrtakw0zn4pt8hbr0w6t9m7",
+      "tags": [
+        "AI 产品"
+      ],
+      "category": "ai-products",
+      "score": 70,
+      "date": "2026-12-14",
+      "publishedAt": "2026-12-13T16:00:00.000Z",
+      "discoveredAt": "2026-12-14T20:39:18.403Z"
+    },
+    {
+      "id": "ow10kqsgafqdww9560hrxw1dj",
+      "title": "Advent of Claude 2026 Day 13：演示在 Claude API 中使用 Agent Skills 生成 .pptx",
+      "originalTitle": "Advent of Claude 2026 - Day 13 - Claude Platform - Skills in the API",
+      "summary": "Anthropic 的 Ado Kukic 在 Advent of Claude 2026 第 13 天演示 Claude Platform API 中的 Agent Skills 用法：向 Messages 请求中加入 Skills 并索要幻灯片，可直接返回真实的 .pptx 文件。官方预置的 pptx、xlsx、docx、pdf Skills 以及用户自行上传的 Skills 都能在请求中加载。",
       "source": "AI HOT · AI 摘要 · X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)",
-      "url": "https://aihot.news/items/rzr09pozfe2kkttrojcrtdb2s",
-      "originalUrl": "https://x.com/adocomplete/status/2131826423690109002",
-      "aihotUrl": "https://aihot.news/items/rzr09pozfe2kkttrojcrtdb2s",
+      "url": "https://aihot.news/items/ow10kqsgafqdww9560hrxw1dj",
+      "originalUrl": "https://x.com/adocomplete/status/2132219006992142626",
+      "aihotUrl": "https://aihot.news/items/ow10kqsgafqdww9560hrxw1dj",
+      "tags": [
+        "AI 产品"
+      ],
+      "category": "ai-products",
+      "score": 69,
+      "date": "2026-12-14",
+      "publishedAt": "2026-12-13T21:00:00.000Z",
+      "discoveredAt": "2026-12-13T21:17:02.780Z"
+    },
+    {
+      "id": "u6hvs5td40v3gdd4s3frj82pj",
+      "title": "DeepSeek-V4.1-Flash-1214 发布，强化 Computer Use 与并行工具调用",
+      "originalTitle": "DeepSeek-V4.1-Flash-1214 更新",
+      "summary": "DeepSeek 发布 DeepSeek-V4.1-Flash-1214，网页端、APP 与 API 已同步更新，API 调用方式与价格不变，仍用 deepseek-flash 访问。",
+      "source": "AI HOT · AI 摘要 · DeepSeek：API 更新日志",
+      "url": "https://aihot.news/items/u6hvs5td40v3gdd4s3frj82pj",
+      "originalUrl": "https://api-docs.deepseek.com/zh-cn/updates/#deepseek-v41-flash-1214-%E6%9B%B4%E6%96%B0",
+      "aihotUrl": "https://aihot.news/items/u6hvs5td40v3gdd4s3frj82pj",
+      "tags": [
+        "AI 模型"
+      ],
+      "category": "ai-models",
+      "score": 68,
+      "date": "2026-12-14",
+      "publishedAt": "2026-12-13T16:00:00.000Z",
+      "discoveredAt": "2026-12-14T12:06:05.224Z"
+    },
+    {
+      "id": "znqcu4aylkpngn8lw72topfp6",
+      "title": "可灵发布 Kling 4.5 Preview：单次生成最长 45 秒视频",
+      "originalTitle": "Kling 4.5 Preview is here! Now open to subscribers, with API access for select enterprise customers and developers, plus MCP and CLI supp...",
+      "summary": "可灵（Kling）发布 Kling 4.5 Preview，向订阅者开放，并为部分企业客户和开发者提供 API 访问及 MCP、CLI 支持。模型单次可生成最长 45 秒视频，提示词最多支持 16,000 token，并新增 480p 低成本草稿模式、18 种新语言的对话支持，以及随剧情演进的立体声音乐生成。",
+      "source": "AI HOT · AI 摘要 · X：可灵 Kling AI (@Kling_ai)",
+      "url": "https://aihot.news/items/znqcu4aylkpngn8lw72topfp6",
+      "originalUrl": "https://x.com/Kling_ai/status/2132491106470564172",
+      "aihotUrl": "https://aihot.news/items/znqcu4aylkpngn8lw72topfp6",
+      "tags": [
+        "AI 模型"
+      ],
+      "category": "ai-models",
+      "score": 67,
+      "date": "2026-12-14",
+      "publishedAt": "2026-12-14T15:01:14.000Z",
+      "discoveredAt": "2026-12-14T15:21:02.360Z"
+    },
+    {
+      "id": "i61lr1grz1yxgikhrvdru95ba",
+      "title": "Sakana AI 发布 Sakana Code 开源编码 Agent 与 Fugu Max v2 编排模型",
+      "originalTitle": "Sakana Code and Fugu Max v2: Closing the Loop for Evolving Agents",
+      "summary": "Sakana AI 发布开源编码 Agent Sakana Code（核心引擎与 CLI 以 Apache 2.0 协议上架 GitHub）和新一代编排模型 Fugu Max v2，默认搭配使用，API 定价为每 1M 输入/输出/缓存 token $1.0/$4.5/$0.1。",
+      "source": "AI HOT · AI 摘要 · Sakana AI：Blog（网页）",
+      "url": "https://aihot.news/items/i61lr1grz1yxgikhrvdru95ba",
+      "originalUrl": "https://sakana.ai/sakana-code-release/",
+      "aihotUrl": "https://aihot.news/items/i61lr1grz1yxgikhrvdru95ba",
       "tags": [
         "AI 产品"
       ],
       "category": "ai-products",
       "score": 67,
-      "date": "2026-12-13",
-      "publishedAt": "2026-12-12T19:00:01.000Z",
-      "discoveredAt": "2026-12-12T19:27:03.535Z"
+      "date": "2026-12-14",
+      "publishedAt": "2026-12-14T15:00:00.000Z",
+      "discoveredAt": "2026-12-15T01:40:10.415Z"
+    },
+    {
+      "id": "jzgpu4ylpv71667cqkn2damj2",
+      "title": "Claude 推出手机主屏小组件功能，可用自然语言自建桌面组件",
+      "originalTitle": "Make your own phone widgets with Claude",
+      "summary": "Claude 推出 beta 版主屏小组件功能，用户用自然语言描述即可生成会议准备、发布倒计时、店铺订单、复古记分牌等组件，可连接一个已授权应用或网站并按需调用 Claude 提炼信息。",
+      "source": "AI HOT · AI 摘要 · Claude：Blog（网页）",
+      "url": "https://aihot.news/items/jzgpu4ylpv71667cqkn2damj2",
+      "originalUrl": "https://claude.com/blog/make-widgets",
+      "aihotUrl": "https://aihot.news/items/jzgpu4ylpv71667cqkn2damj2",
+      "tags": [
+        "AI 产品"
+      ],
+      "category": "ai-products",
+      "score": 66,
+      "date": "2026-12-14",
+      "publishedAt": "2026-12-14T00:00:00.000Z",
+      "discoveredAt": "2026-12-14T17:51:01.317Z"
     }
   ]
 }
