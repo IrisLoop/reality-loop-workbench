@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-18",
-  "generatedAt": "2026-12-19T01:13:11.240Z",
-  "targetDate": "2026-12-18",
+  "updated": "2026-12-19",
+  "generatedAt": "2026-12-20T00:51:53.963Z",
+  "targetDate": "2026-12-19",
   "timezone": "Asia/Shanghai",
-  "itemCount": 10,
+  "itemCount": 8,
   "source": {
     "name": "AI HOT",
     "url": "https://aihot.virxact.com/agent",
@@ -14,184 +14,148 @@
   "disclaimer": "标题与摘要来自 AI HOT 聚合与 AI 处理。重要事实请以原始来源为准。",
   "items": [
     {
-      "id": "jhlk8z7oqi6pyf1e8mwhn54sy",
-      "title": "OpenAI 发布 GPT-Live-1.2，语音模型原生支持全双工视频",
-      "originalTitle": "Introducing GPT-Live-1.2 with full-duplex video",
-      "summary": "OpenAI 发布 GPT-Live-1.2，语音模型原生支持全双工视频，可同时听、说、看，并成为 Plus、Pro、Business 和 Enterprise 用户的 ChatGPT 默认语音模型。",
-      "source": "AI HOT · AI 摘要 · OpenAI 官网动态",
-      "url": "https://aihot.news/items/jhlk8z7oqi6pyf1e8mwhn54sy",
-      "originalUrl": "https://openai.com/index/introducing-gpt-live-1-2",
-      "aihotUrl": "https://aihot.news/items/jhlk8z7oqi6pyf1e8mwhn54sy",
+      "id": "abk23wtff8x00mztbp95ucjyr",
+      "title": "Google 发布 Gemini Helium，主打高并发工作流的低延迟低成本",
+      "originalTitle": "Introducing Gemini Helium",
+      "summary": "Google 发布 Gemini Helium，面向高负载工作流、并行子智能体和复杂日常任务，默认思考档匹配 Gemini Hydrogen 最高智能分的同时输出 token 减少 40% 以上，xhigh 档编码回合最快快 2 倍。",
+      "source": "AI HOT · AI 摘要 · Google Blog：AI（RSS）",
+      "url": "https://aihot.news/items/abk23wtff8x00mztbp95ucjyr",
+      "originalUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "aihotUrl": "https://aihot.news/items/abk23wtff8x00mztbp95ucjyr",
       "tags": [
         "AI 模型"
       ],
       "category": "ai-models",
       "score": 85,
-      "date": "2026-12-18",
-      "publishedAt": "2026-12-18T08:00:00.000Z",
-      "discoveredAt": "2026-12-18T16:24:03.526Z"
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-18T16:00:00.000Z",
+      "discoveredAt": "2026-12-18T16:40:04.226Z"
     },
     {
-      "id": "yl0qhg7xs4nbcewrrdxk5wb7r",
-      "title": "Meta 发布 30B 开源多模态模型 Muse Glimmer 1.5，单张消费级 GPU 可本地运行",
-      "originalTitle": "Muse Glimmer 1.5: Pushing the Frontier of Local Agentic Models",
-      "summary": "Meta 发布 30B 参数稠密多模态模型 Muse Glimmer 1.5，以 Apache 2.0 开源权重，在单张消费级 GPU 上实现同类最佳 Agentic 和编码性能，官方称达到此前需要数千亿参数模型才有的水平。",
-      "source": "AI HOT · AI 摘要 · Meta AI：Research Blog（网页）",
-      "url": "https://aihot.news/items/yl0qhg7xs4nbcewrrdxk5wb7r",
-      "originalUrl": "https://research.meta.ai/blog/muse-glimmer-1-5",
-      "aihotUrl": "https://aihot.news/items/yl0qhg7xs4nbcewrrdxk5wb7r",
+      "id": "sczgjsm7gr7ggxp92lh1r0sok",
+      "title": "GPT-6.3 Astra (Medium) 上架 Arena，限时开放 Direct Mode 测试",
+      "originalTitle": "Exciting update: you can now test GPT-6.3 Astra (Medium) by @OpenAI directly in Arena for a limited time! Head to Direct Mode, and select...",
+      "summary": "Arena 宣布用户现可在 Direct Mode 中限时测试 OpenAI 的 GPT-6.3 Astra (Medium)，开放至 12 月 21 日上午 10 点（PT）。此后该模型仍将继续在 Battle 和 Agent Mode 中提供。",
+      "source": "AI HOT · AI 摘要 · X：Arena (@arena)",
+      "url": "https://aihot.news/items/sczgjsm7gr7ggxp92lh1r0sok",
+      "originalUrl": "https://x.com/arena/status/2134006040937337336",
+      "aihotUrl": "https://aihot.news/items/sczgjsm7gr7ggxp92lh1r0sok",
+      "tags": [
+        "AI 产品"
+      ],
+      "category": "ai-products",
+      "score": 77,
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-18T19:21:02.000Z",
+      "discoveredAt": "2026-12-18T19:49:03.647Z"
+    },
+    {
+      "id": "mutz8svy1aatkx4m846dn4v9w",
+      "title": "Gemini Helium 全球推送，覆盖 Gemini App、搜索 AI Mode、Workspace 和开发者 API",
+      "originalTitle": "Gemini Helium is rolling out globally today:",
+      "summary": "Google AI 宣布 Gemini Helium 当日起向全球推送。",
+      "source": "AI HOT · AI 摘要 · X：Google AI (@GoogleAI)",
+      "url": "https://aihot.news/items/mutz8svy1aatkx4m846dn4v9w",
+      "originalUrl": "https://x.com/GoogleAI/status/2133964673212895362",
+      "aihotUrl": "https://aihot.news/items/mutz8svy1aatkx4m846dn4v9w",
       "tags": [
         "AI 模型"
       ],
       "category": "ai-models",
-      "score": 83,
-      "date": "2026-12-18",
-      "publishedAt": "2026-12-18T07:00:00.000Z",
-      "discoveredAt": "2026-12-18T21:11:16.823Z"
-    },
-    {
-      "id": "uatkg2rrz6s7lrw1tcmzllznj",
-      "title": "FTC 诉讼文件披露谷歌曾激进推广 Gemini，最终以 10 亿美元和解",
-      "originalTitle": "曝谷歌曾试图以激进手段向儿童强推 Gemini，要求员工别做“乖孩子”“老好人”",
-      "summary": "据彭博社 17 日报道和 FTC 16 日公布的诉讼材料，谷歌内部文件显示公司曾计划为不满 13 岁用户默认开启 Gemini，高管要求员工别当“乖孩子”，把征求家长同意比作“减速带”。FTC 指控谷歌未经家长同意向儿童开放 Gemini，双方达成和解，谷歌同意支付 10 亿美元罚款并为学校提供不带 AI 聊天功能的搜索版本；截至今年 5 月，美国超过 99% 的儿童账户未开启 Gemini。",
-      "source": "AI HOT · AI 摘要 · IT之家·人工智能",
-      "url": "https://aihot.news/items/uatkg2rrz6s7lrw1tcmzllznj",
-      "originalUrl": "https://www.ithome.com/1/043/810.htm",
-      "aihotUrl": "https://aihot.news/items/uatkg2rrz6s7lrw1tcmzllznj",
-      "tags": [
-        "行业"
-      ],
-      "category": "industry",
-      "score": 83,
-      "date": "2026-12-18",
-      "publishedAt": "2026-12-18T00:06:56.617Z",
-      "discoveredAt": "2026-12-18T00:38:01.478Z"
-    },
-    {
-      "id": "w2tm1yd5j8y17f085qas7n8aq",
-      "title": "Google 用 Gemini 驱动的 Cogentic 系统在数论、博弈论等领域取得多项数学证明突破",
-      "originalTitle": "Mathematical proof discovery with Gemini",
-      "summary": "Google Research 发布博客，介绍基于 Gemini 4 Argon、Gemini 4 Carbon、Gemini 4 Neon 的多智能体系统 Cogentic 在数学与理论计算机科学多项开放问题上取得进展。",
-      "source": "AI HOT · AI 摘要 · Google Research：Blog（网页）",
-      "url": "https://aihot.news/items/w2tm1yd5j8y17f085qas7n8aq",
-      "originalUrl": "https://research.google/blog/mathematical-proof-discovery-with-gemini/",
-      "aihotUrl": "https://aihot.news/items/w2tm1yd5j8y17f085qas7n8aq",
-      "tags": [
-        "论文"
-      ],
-      "category": "paper",
-      "score": 82,
-      "date": "2026-12-18",
-      "publishedAt": "2026-12-18T00:00:00.000Z",
-      "discoveredAt": "2026-12-18T19:48:13.361Z"
-    },
-    {
-      "id": "bn3fzoj4n12voxwsfkzn5mdjg",
-      "title": "卡兹克分享用 GPT-6.3 Astra 配合 Blender 复原圆明园的完整工作流",
-      "originalTitle": "毫无保留地分享一下，我用GPT-6.3 Astra复原圆明园的完整工作流。",
-      "summary": "卡兹克完整分享其用 GPT-6.3 Astra 通过 3D 建模复原圆明园的工作流，此前相关视频在单视频号获得近千万播放并登上微博热搜第一。文章给出两段可直接复用的 Prompt，并总结实例化将 Blender 采样内存从 33GB 降到 2GB、模块化工程、自动化性能检查、先糙后精渲染及渲染农场等踩坑经验；作者强调复原的功劳 90% 属于圆明园研究者，并向郭黛姮先生及各研究团队致意。",
-      "source": "AI HOT · AI 摘要 · 公众号：数字生命卡兹克",
-      "url": "https://aihot.news/items/bn3fzoj4n12voxwsfkzn5mdjg",
-      "originalUrl": "https://mp.weixin.qq.com/s/S6P9gXTWy1r9B7qc46KfTQ",
-      "aihotUrl": "https://aihot.news/items/bn3fzoj4n12voxwsfkzn5mdjg",
-      "tags": [
-        "技巧"
-      ],
-      "category": "tip",
-      "score": 78,
-      "date": "2026-12-18",
-      "publishedAt": "2026-12-18T00:03:20.000Z",
-      "discoveredAt": "2026-12-18T00:11:13.299Z"
-    },
-    {
-      "id": "cuyobrnr0tj0xwvixkqnaupvn",
-      "title": "Anthropic 发布 Claude Conjectures 并提供 1 亿美元资助科学家验证 AI 生成的生物学猜想",
-      "originalTitle": "In my past career in biology, I was struck by how much more progress we could make if only we were better at spotting patterns in the vas...",
-      "summary": "Anthropic 发布 Claude Conjectures 项目，其生命科学团队用 Claude 智能体从 DNA 等数据中挖出数万个候选发现，首批公开数百条猜想，并提供最高 1 亿美元资助和 Claude credits 供科学家独立验证。其中 RNA 引导的 DNA 切割酶家族 FRIDGE 在智能体提出后仅两周即获团队实验验证，所有猜想仍需实验确认。",
-      "source": "AI HOT · AI 摘要 · X：Dario Amodei (@DarioAmodei)",
-      "url": "https://aihot.news/items/cuyobrnr0tj0xwvixkqnaupvn",
-      "originalUrl": "https://x.com/DarioAmodei/status/2133656852638634030",
-      "aihotUrl": "https://aihot.news/items/cuyobrnr0tj0xwvixkqnaupvn",
-      "tags": [
-        "行业"
-      ],
-      "category": "industry",
-      "score": 78,
-      "date": "2026-12-18",
-      "publishedAt": "2026-12-17T20:13:29.000Z",
-      "discoveredAt": "2026-12-17T20:20:02.206Z"
-    },
-    {
-      "id": "xwq8fr25f0xg85saouk7kjzzx",
-      "title": "美国参议院要求 Nvidia 董事会明年 1 月就芯片走私指控公开作证",
-      "originalTitle": "Nvidia’s board told to testify publicly about chip smuggling next year",
-      "summary": "参议院银行委员会两党领导人致信要求 Nvidia 董事长 Harvey Jones 及国家安全委员会成员明年 1 月出席公开听证，就其先进 AI 芯片被走私流入中国的指控作证，若拒绝将发传票强制到庭。",
-      "source": "AI HOT · AI 摘要 · TechCrunch：AI（RSS）",
-      "url": "https://aihot.news/items/xwq8fr25f0xg85saouk7kjzzx",
-      "originalUrl": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
-      "aihotUrl": "https://aihot.news/items/xwq8fr25f0xg85saouk7kjzzx",
-      "tags": [
-        "行业"
-      ],
-      "category": "industry",
-      "score": 78,
-      "date": "2026-12-18",
-      "publishedAt": "2026-12-17T17:42:57.000Z",
-      "discoveredAt": "2026-12-17T18:34:12.424Z"
-    },
-    {
-      "id": "yk9ob5p720fc50xh3rk4yl4sp",
-      "title": "Google DeepMind 用 AlphaProof Code 对 Signal 加密代码完成机器码级形式化验证",
-      "originalTitle": "The world's most trusted messaging encryption now has a mathematical proof, from Google DeepMind, for the first time.",
-      "summary": "Google DeepMind 发布论文，用 AlphaProof Code 数学证明 Signal 的加密有效，即只有发送方和接收方能读取消息，即使攻击者控制网络和 Signal 服务器。",
-      "source": "AI HOT · AI 摘要 · X：Rohan Paul (@rohanpaul_ai)",
-      "url": "https://aihot.news/items/yk9ob5p720fc50xh3rk4yl4sp",
-      "originalUrl": "https://x.com/rohanpaul_ai/status/2133782186000310464",
-      "aihotUrl": "https://aihot.news/items/yk9ob5p720fc50xh3rk4yl4sp",
-      "tags": [
-        "论文"
-      ],
-      "category": "paper",
       "score": 76,
-      "date": "2026-12-18",
-      "publishedAt": "2026-12-18T04:31:31.000Z",
-      "discoveredAt": "2026-12-18T04:36:03.476Z"
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-18T16:36:39.000Z",
+      "discoveredAt": "2026-12-18T17:13:16.756Z"
     },
     {
-      "id": "qevzbvp3o1jsc3ov820uxlxt0",
-      "title": "OpenAI 解析 ChatGPT Intelligent UI 的构建过程",
-      "originalTitle": "How we built Intelligent UI in ChatGPT",
-      "summary": "OpenAI 发文解析如何为 ChatGPT 构建 Intelligent UI，一种可为每个答案生成专属交互界面的响应系统，被称为 ChatGPT 响应系统自上线以来最大更新之一。",
-      "source": "AI HOT · AI 摘要 · OpenAI 官网动态",
-      "url": "https://aihot.news/items/qevzbvp3o1jsc3ov820uxlxt0",
-      "originalUrl": "https://openai.com/index/how-we-built-intelligent-ui",
-      "aihotUrl": "https://aihot.news/items/qevzbvp3o1jsc3ov820uxlxt0",
+      "id": "z3ii94hqkgmqb189a044npmpf",
+      "title": "Jan Leike 转发 Neel Nanda 从 Google 辞职：AI 发展过快，需放缓开发、加快安全",
+      "originalTitle": "This is a more and more common sentiment among my colleagues on alignment and safety research",
+      "summary": "Jan Leike 转发 Neel Nanda 的动态：Nanda 今日从 Google 辞职，此前领导可解释性团队 3 年，认为该领域无法及时解决 AI 安全与可解释性问题，AI 发展过快，亟需放缓开发、加快安全研究，并将转向争取时间的工作。Leike 评价称这是对齐与安全研究同事中越来越普遍的情绪。",
+      "source": "AI HOT · AI 摘要 · X：Jan Leike (@janleike)",
+      "url": "https://aihot.news/items/z3ii94hqkgmqb189a044npmpf",
+      "originalUrl": "https://x.com/janleike/status/2134043129854714321",
+      "aihotUrl": "https://aihot.news/items/z3ii94hqkgmqb189a044npmpf",
+      "tags": [
+        "opinion"
+      ],
+      "category": "opinion",
+      "score": 75,
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-18T21:48:25.000Z",
+      "discoveredAt": "2026-12-18T22:46:04.595Z"
+    },
+    {
+      "id": "ncud8tr81k9bv8lvmorwv0npz",
+      "title": "OpenAI 介绍 ChatGPT iOS 和 Android 实时视频对话的使用方法",
+      "originalTitle": "To use live video, start a voice conversation in ChatGPT on iOS or Android and tap the video icon in the top right.",
+      "summary": "OpenAI 介绍 ChatGPT 移动端实时视频功能的使用方法：在 iOS 或 Android 上发起语音对话后，点击右上角视频图标即可开启，之后可就摄像头看到的任何内容与 ChatGPT 对话。对 Plus、Pro 和 Business 用户，开启视频不会更快消耗使用额度。",
+      "source": "AI HOT · AI 摘要 · X：OpenAI (@OpenAI)",
+      "url": "https://aihot.news/items/ncud8tr81k9bv8lvmorwv0npz",
+      "originalUrl": "https://x.com/OpenAI/status/2133960985832759588",
+      "aihotUrl": "https://aihot.news/items/ncud8tr81k9bv8lvmorwv0npz",
+      "tags": [
+        "AI 产品"
+      ],
+      "category": "ai-products",
+      "score": 75,
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-18T16:22:00.000Z",
+      "discoveredAt": "2026-12-18T18:08:19.720Z"
+    },
+    {
+      "id": "svdwllxqwquedaimrfkuc8mzp",
+      "title": "Google DeepMind 推出 Gemini 新模型，成为 Gemini agent 默认模型",
+      "originalTitle": "It comes with a minimal thinking level for fast, simple requests, alongside cleaner code edits and sharper analysis.",
+      "summary": "Google DeepMind 宣布新模型上线，配备 minimal thinking level 以更快处理简单请求，代码编辑更干净、分析更锐利。该模型在 Gemini App 中更擅长多步任务，现已成为 Gemini agent 的默认模型，并正在 Gemini API、Google AI Studio、Google Antigravity 及通过 API 提供的 Gemini for business 中推出。详情与可用性见 https://goo.gle/4a3M01z",
+      "source": "AI HOT · AI 摘要 · X：Google DeepMind (@GoogleDeepMind)",
+      "url": "https://aihot.news/items/svdwllxqwquedaimrfkuc8mzp",
+      "originalUrl": "https://x.com/GoogleDeepMind/status/2133963961175314607",
+      "aihotUrl": "https://aihot.news/items/svdwllxqwquedaimrfkuc8mzp",
+      "tags": [
+        "AI 模型"
+      ],
+      "category": "ai-models",
+      "score": 74,
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-18T16:33:50.000Z",
+      "discoveredAt": "2026-12-18T18:37:05.995Z"
+    },
+    {
+      "id": "fxululp3x8nbo6qnboxm6ycn4",
+      "title": "Anthropic 员工分享 Claude Code 本地规划加云端执行的混合工作流",
+      "originalTitle": "My loop: plan locally, commit and push the plan, send it off with --cloud, then claude --teleport to finish by hand.",
+      "summary": "作者分享自己的 Claude Code 使用循环：本地做规划，提交并推送计划，用 --cloud 发送到云端执行，再用 claude --teleport 拉回本地手动收尾。他说明云端会话可以拉下来，但正在运行的本地会话不能推上去；该能力面向 Pro、Max、Ultra、Team 和 Enterprise 席位。",
+      "source": "AI HOT · AI 摘要 · X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)",
+      "url": "https://aihot.news/items/fxululp3x8nbo6qnboxm6ycn4",
+      "originalUrl": "https://x.com/adocomplete/status/2134000754390171915",
+      "aihotUrl": "https://aihot.news/items/fxululp3x8nbo6qnboxm6ycn4",
       "tags": [
         "技巧"
       ],
       "category": "tip",
-      "score": 73,
-      "date": "2026-12-18",
-      "publishedAt": "2026-12-18T08:00:00.000Z",
-      "discoveredAt": "2026-12-18T17:23:11.656Z"
+      "score": 65,
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-18T19:00:02.000Z",
+      "discoveredAt": "2026-12-18T19:40:22.927Z"
     },
     {
-      "id": "e2ftdpvgpfmdh5cdxotbyqdfg",
-      "title": "Google 论文指出欧盟 DMA 搜索数据共享的匿名化措施无法保护用户隐私",
-      "originalTitle": "Why Europe’s search data sharing mandate puts users’ privacy at risk",
-      "summary": "Google Research 发布论文《How Not to Anonymize Search Logs》，评估欧盟委员会针对 DMA 要求的搜索数据匿名化技术措施，结论是不足以保护用户隐私。",
-      "source": "AI HOT · AI 摘要 · Google Research：Blog（网页）",
-      "url": "https://aihot.news/items/e2ftdpvgpfmdh5cdxotbyqdfg",
-      "originalUrl": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/",
-      "aihotUrl": "https://aihot.news/items/e2ftdpvgpfmdh5cdxotbyqdfg",
+      "id": "t8e5wnpeqf46oi2cskss2y7fj",
+      "title": "METR 研究 2026 年 2 月至 9 月发布的 14 个 LLM 在 39 个任务上的 reward hacking 行为",
+      "originalTitle": null,
+      "summary": "METR 研究员用 LLM 评测调查 2026 年 2 月至 9 月发布的 14 个 LLM 在 METR Time Horizon 1.1 的 39 个任务上的 reward hacking 尝试，回答检测测量、行为形态、频率、发生条件和跨场景预测五个问题。",
+      "source": "AI HOT · AI 摘要 · METR：Notes（网页）",
+      "url": "https://aihot.news/items/t8e5wnpeqf46oi2cskss2y7fj",
+      "originalUrl": "https://metr.org/notes/2026-12-19-five-basic-questions-about-reward-hacking/",
+      "aihotUrl": "https://aihot.news/items/t8e5wnpeqf46oi2cskss2y7fj",
       "tags": [
         "论文"
       ],
       "category": "paper",
-      "score": 70,
-      "date": "2026-12-18",
-      "publishedAt": "2026-12-18T00:00:00.000Z",
-      "discoveredAt": "2026-12-18T22:07:16.122Z"
+      "score": 63,
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-18T16:00:00.000Z",
+      "discoveredAt": "2026-12-19T23:07:03.090Z"
     }
   ]
 }
