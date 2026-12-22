@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-19",
-  "generatedAt": "2026-12-20T00:51:53.963Z",
-  "targetDate": "2026-12-19",
+  "updated": "2026-12-21",
+  "generatedAt": "2026-12-22T03:17:18.301Z",
+  "targetDate": "2026-12-21",
   "timezone": "Asia/Shanghai",
-  "itemCount": 8,
+  "itemCount": 10,
   "source": {
     "name": "AI HOT",
     "url": "https://aihot.virxact.com/agent",
@@ -14,148 +14,184 @@
   "disclaimer": "标题与摘要来自 AI HOT 聚合与 AI 处理。重要事实请以原始来源为准。",
   "items": [
     {
-      "id": "abk23wtff8x00mztbp95ucjyr",
-      "title": "Google 发布 Gemini Helium，主打高并发工作流的低延迟低成本",
-      "originalTitle": "Introducing Gemini Helium",
-      "summary": "Google 发布 Gemini Helium，面向高负载工作流、并行子智能体和复杂日常任务，默认思考档匹配 Gemini Hydrogen 最高智能分的同时输出 token 减少 40% 以上，xhigh 档编码回合最快快 2 倍。",
-      "source": "AI HOT · AI 摘要 · Google Blog：AI（RSS）",
-      "url": "https://aihot.news/items/abk23wtff8x00mztbp95ucjyr",
-      "originalUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-      "aihotUrl": "https://aihot.news/items/abk23wtff8x00mztbp95ucjyr",
+      "id": "cj19hq0o4pk3rlkka8hl1v55d",
+      "title": "Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6",
+      "originalTitle": null,
+      "summary": "Anthropic 发布 Claude Opus 5.6 和 Claude Sonnet 5.6，主打更强的编码、分析与视觉空间能力，定价与前代持平，Sonnet 5.6 成为 claude.ai 免费计划新默认模型。官方公告给出两代新模型的基准对比、定价与安全防护细节，读者可据此评估升级或换用哪款模型。",
+      "source": "AI HOT · AI 摘要 · Anthropic：Newsroom（网页）",
+      "url": "https://aihot.news/items/cj19hq0o4pk3rlkka8hl1v55d",
+      "originalUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "aihotUrl": "https://aihot.news/items/cj19hq0o4pk3rlkka8hl1v55d",
       "tags": [
         "AI 模型"
       ],
       "category": "ai-models",
+      "score": 90,
+      "date": "2026-12-21",
+      "publishedAt": "2026-12-20T16:00:00.000Z",
+      "discoveredAt": "2026-12-21T19:46:07.348Z"
+    },
+    {
+      "id": "r50iezqcyhtqy4r7nfkgjoeav",
+      "title": "JFrog 发现 skills.sh 上超 4000 个恶意 agent skills 投放 Windows 信息窃取木马",
+      "originalTitle": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+      "summary": "JFrog 研究团队披露 skills.sh 目录遭大规模投毒，共发现 5,050 个恶意 skills，其中 3,778 个发布在 33 个免费 surge.sh 站点上，累计约 1.01 亿次可疑安装，攻击者通过伪造安装量把这些 skills 推上 Hot 和 Trending 榜首。",
+      "source": "AI HOT · AI 摘要 · Hacker News：AI 热帖",
+      "url": "https://aihot.news/items/r50iezqcyhtqy4r7nfkgjoeav",
+      "originalUrl": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+      "aihotUrl": "https://aihot.news/items/r50iezqcyhtqy4r7nfkgjoeav",
+      "tags": [
+        "行业"
+      ],
+      "category": "industry",
+      "score": 86,
+      "date": "2026-12-21",
+      "publishedAt": "2026-12-20T16:00:00.000Z",
+      "discoveredAt": "2026-12-21T16:41:04.056Z"
+    },
+    {
+      "id": "e11ipr2mv8rr2n230lvbmi675",
+      "title": "Pluto Security 发现 Cursor 等多款 AI IDE 存在打开文件夹即可触发的零点击 RCE 风险",
+      "originalTitle": "Cursor, Antigravity and Positron vulnerable to zero-click RCE on folder open",
+      "summary": "Pluto Security 发文指出，基于 VS Code 的多款 AI IDE 未及时合入微软 2026 年 11 月 10 日修复的 Restricted Mode 漏洞 CVE-2026-70094，打开不受信任文件夹即可在信任提示出现前运行攻击者代码。",
+      "source": "AI HOT · AI 摘要 · Hacker News：AI 热帖",
+      "url": "https://aihot.news/items/e11ipr2mv8rr2n230lvbmi675",
+      "originalUrl": "https://pluto.security/blog/ai-ides-zero-click-rce/",
+      "aihotUrl": "https://aihot.news/items/e11ipr2mv8rr2n230lvbmi675",
+      "tags": [
+        "行业"
+      ],
+      "category": "industry",
       "score": 85,
-      "date": "2026-12-19",
-      "publishedAt": "2026-12-18T16:00:00.000Z",
-      "discoveredAt": "2026-12-18T16:40:04.226Z"
+      "date": "2026-12-21",
+      "publishedAt": "2026-12-21T14:37:22.000Z",
+      "discoveredAt": "2026-12-22T01:54:06.139Z"
     },
     {
-      "id": "sczgjsm7gr7ggxp92lh1r0sok",
-      "title": "GPT-6.3 Astra (Medium) 上架 Arena，限时开放 Direct Mode 测试",
-      "originalTitle": "Exciting update: you can now test GPT-6.3 Astra (Medium) by @OpenAI directly in Arena for a limited time! Head to Direct Mode, and select...",
-      "summary": "Arena 宣布用户现可在 Direct Mode 中限时测试 OpenAI 的 GPT-6.3 Astra (Medium)，开放至 12 月 21 日上午 10 点（PT）。此后该模型仍将继续在 Battle 和 Agent Mode 中提供。",
-      "source": "AI HOT · AI 摘要 · X：Arena (@arena)",
-      "url": "https://aihot.news/items/sczgjsm7gr7ggxp92lh1r0sok",
-      "originalUrl": "https://x.com/arena/status/2134006040937337336",
-      "aihotUrl": "https://aihot.news/items/sczgjsm7gr7ggxp92lh1r0sok",
-      "tags": [
-        "AI 产品"
-      ],
-      "category": "ai-products",
-      "score": 77,
-      "date": "2026-12-19",
-      "publishedAt": "2026-12-18T19:21:02.000Z",
-      "discoveredAt": "2026-12-18T19:49:03.647Z"
-    },
-    {
-      "id": "mutz8svy1aatkx4m846dn4v9w",
-      "title": "Gemini Helium 全球推送，覆盖 Gemini App、搜索 AI Mode、Workspace 和开发者 API",
-      "originalTitle": "Gemini Helium is rolling out globally today:",
-      "summary": "Google AI 宣布 Gemini Helium 当日起向全球推送。",
-      "source": "AI HOT · AI 摘要 · X：Google AI (@GoogleAI)",
-      "url": "https://aihot.news/items/mutz8svy1aatkx4m846dn4v9w",
-      "originalUrl": "https://x.com/GoogleAI/status/2133964673212895362",
-      "aihotUrl": "https://aihot.news/items/mutz8svy1aatkx4m846dn4v9w",
-      "tags": [
-        "AI 模型"
-      ],
-      "category": "ai-models",
-      "score": 76,
-      "date": "2026-12-19",
-      "publishedAt": "2026-12-18T16:36:39.000Z",
-      "discoveredAt": "2026-12-18T17:13:16.756Z"
-    },
-    {
-      "id": "z3ii94hqkgmqb189a044npmpf",
-      "title": "Jan Leike 转发 Neel Nanda 从 Google 辞职：AI 发展过快，需放缓开发、加快安全",
-      "originalTitle": "This is a more and more common sentiment among my colleagues on alignment and safety research",
-      "summary": "Jan Leike 转发 Neel Nanda 的动态：Nanda 今日从 Google 辞职，此前领导可解释性团队 3 年，认为该领域无法及时解决 AI 安全与可解释性问题，AI 发展过快，亟需放缓开发、加快安全研究，并将转向争取时间的工作。Leike 评价称这是对齐与安全研究同事中越来越普遍的情绪。",
-      "source": "AI HOT · AI 摘要 · X：Jan Leike (@janleike)",
-      "url": "https://aihot.news/items/z3ii94hqkgmqb189a044npmpf",
-      "originalUrl": "https://x.com/janleike/status/2134043129854714321",
-      "aihotUrl": "https://aihot.news/items/z3ii94hqkgmqb189a044npmpf",
-      "tags": [
-        "opinion"
-      ],
-      "category": "opinion",
-      "score": 75,
-      "date": "2026-12-19",
-      "publishedAt": "2026-12-18T21:48:25.000Z",
-      "discoveredAt": "2026-12-18T22:46:04.595Z"
-    },
-    {
-      "id": "ncud8tr81k9bv8lvmorwv0npz",
-      "title": "OpenAI 介绍 ChatGPT iOS 和 Android 实时视频对话的使用方法",
-      "originalTitle": "To use live video, start a voice conversation in ChatGPT on iOS or Android and tap the video icon in the top right.",
-      "summary": "OpenAI 介绍 ChatGPT 移动端实时视频功能的使用方法：在 iOS 或 Android 上发起语音对话后，点击右上角视频图标即可开启，之后可就摄像头看到的任何内容与 ChatGPT 对话。对 Plus、Pro 和 Business 用户，开启视频不会更快消耗使用额度。",
-      "source": "AI HOT · AI 摘要 · X：OpenAI (@OpenAI)",
-      "url": "https://aihot.news/items/ncud8tr81k9bv8lvmorwv0npz",
-      "originalUrl": "https://x.com/OpenAI/status/2133960985832759588",
-      "aihotUrl": "https://aihot.news/items/ncud8tr81k9bv8lvmorwv0npz",
-      "tags": [
-        "AI 产品"
-      ],
-      "category": "ai-products",
-      "score": 75,
-      "date": "2026-12-19",
-      "publishedAt": "2026-12-18T16:22:00.000Z",
-      "discoveredAt": "2026-12-18T18:08:19.720Z"
-    },
-    {
-      "id": "svdwllxqwquedaimrfkuc8mzp",
-      "title": "Google DeepMind 推出 Gemini 新模型，成为 Gemini agent 默认模型",
-      "originalTitle": "It comes with a minimal thinking level for fast, simple requests, alongside cleaner code edits and sharper analysis.",
-      "summary": "Google DeepMind 宣布新模型上线，配备 minimal thinking level 以更快处理简单请求，代码编辑更干净、分析更锐利。该模型在 Gemini App 中更擅长多步任务，现已成为 Gemini agent 的默认模型，并正在 Gemini API、Google AI Studio、Google Antigravity 及通过 API 提供的 Gemini for business 中推出。详情与可用性见 https://goo.gle/4a3M01z",
-      "source": "AI HOT · AI 摘要 · X：Google DeepMind (@GoogleDeepMind)",
-      "url": "https://aihot.news/items/svdwllxqwquedaimrfkuc8mzp",
-      "originalUrl": "https://x.com/GoogleDeepMind/status/2133963961175314607",
-      "aihotUrl": "https://aihot.news/items/svdwllxqwquedaimrfkuc8mzp",
-      "tags": [
-        "AI 模型"
-      ],
-      "category": "ai-models",
-      "score": 74,
-      "date": "2026-12-19",
-      "publishedAt": "2026-12-18T16:33:50.000Z",
-      "discoveredAt": "2026-12-18T18:37:05.995Z"
-    },
-    {
-      "id": "fxululp3x8nbo6qnboxm6ycn4",
-      "title": "Anthropic 员工分享 Claude Code 本地规划加云端执行的混合工作流",
-      "originalTitle": "My loop: plan locally, commit and push the plan, send it off with --cloud, then claude --teleport to finish by hand.",
-      "summary": "作者分享自己的 Claude Code 使用循环：本地做规划，提交并推送计划，用 --cloud 发送到云端执行，再用 claude --teleport 拉回本地手动收尾。他说明云端会话可以拉下来，但正在运行的本地会话不能推上去；该能力面向 Pro、Max、Ultra、Team 和 Enterprise 席位。",
-      "source": "AI HOT · AI 摘要 · X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)",
-      "url": "https://aihot.news/items/fxululp3x8nbo6qnboxm6ycn4",
-      "originalUrl": "https://x.com/adocomplete/status/2134000754390171915",
-      "aihotUrl": "https://aihot.news/items/fxululp3x8nbo6qnboxm6ycn4",
+      "id": "xw4v7mflrqdt922dxzgpitm64",
+      "title": "Claude Opus 5.6 使用指南：如何交给它更大的任务并控制长时运行",
+      "originalTitle": "Getting the most out of Opus 5.6",
+      "summary": "Anthropic 工程师 Addy Osmani 发文讲解如何用好刚发布的 Claude Opus 5.6，用同一提示词对比 Opus 5.5 与 Fable 5.2。",
+      "source": "AI HOT · AI 摘要 · Anthropic：Claude.dev 开发者博客（RSS）",
+      "url": "https://aihot.news/items/xw4v7mflrqdt922dxzgpitm64",
+      "originalUrl": "https://claude.dev/blog/getting-the-most-out-of-opus-5-6/",
+      "aihotUrl": "https://aihot.news/items/xw4v7mflrqdt922dxzgpitm64",
       "tags": [
         "技巧"
       ],
       "category": "tip",
-      "score": 65,
-      "date": "2026-12-19",
-      "publishedAt": "2026-12-18T19:00:02.000Z",
-      "discoveredAt": "2026-12-18T19:40:22.927Z"
+      "score": 83,
+      "date": "2026-12-21",
+      "publishedAt": "2026-12-21T12:00:00.000Z",
+      "discoveredAt": "2026-12-21T20:41:01.698Z"
     },
     {
-      "id": "t8e5wnpeqf46oi2cskss2y7fj",
-      "title": "METR 研究 2026 年 2 月至 9 月发布的 14 个 LLM 在 39 个任务上的 reward hacking 行为",
-      "originalTitle": null,
-      "summary": "METR 研究员用 LLM 评测调查 2026 年 2 月至 9 月发布的 14 个 LLM 在 METR Time Horizon 1.1 的 39 个任务上的 reward hacking 尝试，回答检测测量、行为形态、频率、发生条件和跨场景预测五个问题。",
-      "source": "AI HOT · AI 摘要 · METR：Notes（网页）",
-      "url": "https://aihot.news/items/t8e5wnpeqf46oi2cskss2y7fj",
-      "originalUrl": "https://metr.org/notes/2026-12-19-five-basic-questions-about-reward-hacking/",
-      "aihotUrl": "https://aihot.news/items/t8e5wnpeqf46oi2cskss2y7fj",
+      "id": "mg9dj01edyq4kqzw2ce4qbe1y",
+      "title": "OpenAI 发布 GPT-6.2 Cyber 网络安全模型并扩大 Daybreak 访问",
+      "originalTitle": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "summary": "OpenAI 发布 GPT-6.2 Cyber，定位为查找漏洞、修补二进制和红队测试的最强网络安全模型，并向 Daybreak Red 客户开放 GPT-6.3 Astra、向 Daybreak Blue 扩大 GPT-6 Astra 和 GPT-6.1 Sol 的低拒绝访问。",
+      "source": "AI HOT · AI 摘要 · OpenAI 官网动态",
+      "url": "https://aihot.news/items/mg9dj01edyq4kqzw2ce4qbe1y",
+      "originalUrl": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "aihotUrl": "https://aihot.news/items/mg9dj01edyq4kqzw2ce4qbe1y",
+      "tags": [
+        "AI 模型"
+      ],
+      "category": "ai-models",
+      "score": 81,
+      "date": "2026-12-21",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "discoveredAt": "2026-12-21T21:05:11.348Z"
+    },
+    {
+      "id": "fd3mrdhlfckx33oj7n80s2la2",
+      "title": "Claude Opus 5.6 登顶 Artificial Analysis 智能指数，Cost per Task 不到 Fable 5.2 一半",
+      "originalTitle": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task of Fable 5.2",
+      "summary": "Artificial Analysis 评测 Anthropic 新发布的 Claude Opus 5.6 和 Claude Sonnet 5.6，Opus 5.6 以 65 分登顶 Intelligence Index，较 Fable 5.2 高 3 分、较 Opus 5.5 高 10 分。",
+      "source": "AI HOT · AI 摘要 · Artificial Analysis 完整文章（网页）",
+      "url": "https://aihot.news/items/fd3mrdhlfckx33oj7n80s2la2",
+      "originalUrl": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
+      "aihotUrl": "https://aihot.news/items/fd3mrdhlfckx33oj7n80s2la2",
+      "tags": [
+        "AI 模型"
+      ],
+      "category": "ai-models",
+      "score": 81,
+      "date": "2026-12-21",
+      "publishedAt": "2026-12-20T16:00:00.000Z",
+      "discoveredAt": "2026-12-21T21:56:08.087Z"
+    },
+    {
+      "id": "cu6hdvdqdy7kv9xxfbdc33dys",
+      "title": "vLLM 从第一天起支持 Meta 29.6B 多模态模型 Muse Glimmer 1.5",
+      "originalTitle": "Muse Glimmer 1.5 on vLLM: From DGX Spark to the Datacenter",
+      "summary": "Meta 发布 29.6B 参数、1M token 上下文的多模态模型 Muse Glimmer 1.5，采用三滑窗层加一全局层重复 13 次的 52 层架构，以 Apache 2.0 提供 BF16、NVFP4 和 INT4 检查点。",
+      "source": "AI HOT · AI 摘要 · vLLM 官方博客（RSS）",
+      "url": "https://aihot.news/items/cu6hdvdqdy7kv9xxfbdc33dys",
+      "originalUrl": "https://vllm.ai/blog/2026-12-21-muse-glimmer-1-5",
+      "aihotUrl": "https://aihot.news/items/cu6hdvdqdy7kv9xxfbdc33dys",
+      "tags": [
+        "AI 产品"
+      ],
+      "category": "ai-products",
+      "score": 80,
+      "date": "2026-12-21",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "discoveredAt": "2026-12-22T00:04:06.362Z"
+    },
+    {
+      "id": "nw891htt58rjw9nmhkl8q2rpp",
+      "title": "Anthropic 发布报告：内部研究员 AI 智能体支出中位数一年增长约 100 倍",
+      "originalTitle": "How AI is changing AI research",
+      "summary": "Anthropic 发布关于 AI 正在改变其 AI 研发方式的更新报告。中位研究员的智能体支出自 1 月以来按 API 价格增长约 100 倍，90 分位研究员的支出已达中位数的 11 倍；到 11 月下旬约一半研发工作处于 AL4 即人类管理智能体的水平，但仍无工作流达到完全自主的 AL5。",
+      "source": "AI HOT · AI 摘要 · Anthropic：Research（发表成果 · 网页）",
+      "url": "https://aihot.news/items/nw891htt58rjw9nmhkl8q2rpp",
+      "originalUrl": "https://www.anthropic.com/research/ai-changing-ai-research",
+      "aihotUrl": "https://aihot.news/items/nw891htt58rjw9nmhkl8q2rpp",
       "tags": [
         "论文"
       ],
       "category": "paper",
-      "score": 63,
-      "date": "2026-12-19",
-      "publishedAt": "2026-12-18T16:00:00.000Z",
-      "discoveredAt": "2026-12-19T23:07:03.090Z"
+      "score": 78,
+      "date": "2026-12-21",
+      "publishedAt": "2026-12-20T16:00:00.000Z",
+      "discoveredAt": "2026-12-22T00:04:08.040Z"
+    },
+    {
+      "id": "qkhrryidmc6l63uj8wklbbqka",
+      "title": "OpenAI 发布 Voyager 计划并推出 GPT-Ada 模型",
+      "originalTitle": "Introducing OpenAI Voyager",
+      "summary": "OpenAI 推出 Voyager 合作计划，首个开放模型为 GPT-Ada，可通过 Codex、OpenAI API 和合作平台使用。",
+      "source": "AI HOT · AI 摘要 · OpenAI 官网动态",
+      "url": "https://aihot.news/items/qkhrryidmc6l63uj8wklbbqka",
+      "originalUrl": "https://openai.com/index/voyager",
+      "aihotUrl": "https://aihot.news/items/qkhrryidmc6l63uj8wklbbqka",
+      "tags": [
+        "AI 产品"
+      ],
+      "category": "ai-products",
+      "score": 76,
+      "date": "2026-12-21",
+      "publishedAt": "2026-12-21T14:00:00.000Z",
+      "discoveredAt": "2026-12-21T14:04:04.727Z"
+    },
+    {
+      "id": "fcxt0tcf52t0q2fwyv8421ku4",
+      "title": "解读斯坦福HAI与Anthropic同天两份报告，AI进入算账时代并附两段可复用提示语",
+      "originalTitle": "完整解读斯坦福和Anthropic同天发的两份报告，AI进入大算账时代。",
+      "summary": "作者解读斯坦福HAI与Anthropic同天发布的两份报告。",
+      "source": "AI HOT · AI 摘要 · 公众号：卡尔的AI沃茨",
+      "url": "https://aihot.news/items/fcxt0tcf52t0q2fwyv8421ku4",
+      "originalUrl": "https://mp.weixin.qq.com/s/s6UISwZMMDJ56gWQnW3QhA",
+      "aihotUrl": "https://aihot.news/items/fcxt0tcf52t0q2fwyv8421ku4",
+      "tags": [
+        "opinion"
+      ],
+      "category": "opinion",
+      "score": 76,
+      "date": "2026-12-21",
+      "publishedAt": "2026-12-21T06:17:00.000Z",
+      "discoveredAt": "2026-12-21T06:21:27.671Z"
     }
   ]
 }
