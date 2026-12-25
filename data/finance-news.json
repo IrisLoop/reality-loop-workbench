@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "status": "partial",
-  "updated": "2026-12-23",
-  "generatedAt": "2026-12-24T02:29:42.940Z",
-  "targetDate": "2026-12-23",
+  "updated": "2026-12-24",
+  "generatedAt": "2026-12-25T02:28:31.283Z",
+  "targetDate": "2026-12-24",
   "timezone": "Asia/Shanghai",
-  "itemCount": 1,
+  "itemCount": 2,
   "targetItemCount": 10,
   "sourceHealth": [
     {
@@ -17,7 +17,7 @@
     {
       "name": "中国人民银行",
       "status": "ok",
-      "itemCount": 1,
+      "itemCount": 2,
       "message": ""
     },
     {
@@ -43,26 +43,48 @@
   "disclaimer": "以上内容仅用于金融知识学习，不构成投资建议。重要事实请以原始来源、监管机构或交易所披露为准。",
   "items": [
     {
-      "id": "8321725e539e978cfb05",
+      "id": "6ca2b7e96d070869acb6",
       "category": "policy_regulation",
       "categoryLabel": "政策与监管",
-      "title": "2026年11月金融市场运行情况",
+      "title": "中国人民银行行长潘功胜会见香港金融管理局总裁余伟文",
       "summary": null,
       "source": "中国人民银行",
       "sources": [
         {
           "name": "中国人民银行",
-          "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026122316001575299/index.html",
+          "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026122417171214638/index.html",
           "urlType": "article"
         }
       ],
-      "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026122316001575299/index.html",
+      "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026122417171214638/index.html",
       "urlType": "article",
-      "publishedAt": "2026-12-23T08:00:15.000Z",
-      "date": "2026-12-23",
+      "publishedAt": "2026-12-24T09:17:12.000Z",
+      "date": "2026-12-24",
       "verification": "official",
       "whySelected": "来自官方机构、监管部门或交易所公开信息",
-      "score": 47
+      "score": 52
+    },
+    {
+      "id": "71918451adc027f947fc",
+      "category": "policy_regulation",
+      "categoryLabel": "政策与监管",
+      "title": "中国人民银行与哈萨克斯坦国家银行举行中哈合作委员会金融合作分委会第十四次会议",
+      "summary": null,
+      "source": "中国人民银行",
+      "sources": [
+        {
+          "name": "中国人民银行",
+          "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026122414175325714/index.html",
+          "urlType": "article"
+        }
+      ],
+      "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026122414175325714/index.html",
+      "urlType": "article",
+      "publishedAt": "2026-12-24T06:17:53.000Z",
+      "date": "2026-12-24",
+      "verification": "official",
+      "whySelected": "来自官方机构、监管部门或交易所公开信息",
+      "score": 52
     }
   ]
 }
